@@ -13,7 +13,8 @@ GROUPS = {
 FLAGGED_GROUPS = ["red", "orange", "yellow"]
 
 RED_STATUSES = ["HIGH", "Low", "Insufficient"]
-ORANGE_STATUSES = ["Borderline", "High-normal", "Slightly high", "Trace", "Slightly abnormal"]
+ORANGE_STATUSES = ["Borderline", "High-normal", "Slightly high", "Trace", "Slightly abnormal",
+                   "Above target", "Below target"]  # home readings that miss their target
 
 
 def color_group(status):

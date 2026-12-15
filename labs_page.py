@@ -45,6 +45,64 @@ def value_column(blood):
     return [name for name in blood.columns if name.startswith("Value")][0]
 
 
+# --- Home readings ---
+
+def add_home_readings(blood, lab_log, profile):
+    """Fill in results that are missing from the blood report but are in lab_log.csv.
+
+    Blood pressure and body weight are measured at home. For each one, this takes the
+    latest reading and date, and sets the status by comparing it with the target.
+    Returns a changed copy; the original data is left alone.
+    """
+    blood = blood.copy()
+    values = value_column(blood)
+    # The report's date is in the column name. Home readings get their own date below.
+    blood["Date"] = values[values.find("(") + 1 : -1]
+    blood.loc[blood[values].isna(), "Date"] = "–"  # no value means no date
+
+    # Body weight: the goal is in profile.csv (lower is better).
+    goal = to_number(get_profile_value(profile, "Goal weight (lb)"))
+    is_weight = blood["Test"] == "Body weight"
+    blood.loc[is_weight, "Target"] = f"≤ {goal:g}"
+    blood.loc[is_weight, "Target (number)"] = goal
+    blood.loc[is_weight, "Better if"] = "lower"
+    blood.loc[is_weight, "Action"] = blood.loc[is_weight, "Action"].str.replace("TO CONFIRM", f"{goal:g} lb")
+
+    for index, row in blood.iterrows():
+        # Only fill in rows that have no result on the report.
+        if color_group(row["Status"]) != "grey":
+            continue
+        readings = lab_log[lab_log[LAB_LOG_TEST_COLUMN] == row["Test"]].dropna(subset=["Value"])
+        if readings.empty:
+            continue
+
+        latest = readings.sort_values("Date").iloc[-1]
+        number = to_number(latest["Value"])
+        # :g turns 129.0 into 129. Text results are kept as they are.
+        blood.loc[index, values] = str(latest["Value"]) if number is None else f"{number:g}"
+        blood.loc[index, "Date"] = f"{latest['Date']:%d %b %Y}"
+
+        target = to_number(row["Target (number)"])
+        if number is None or target is None:
+            blood.loc[index, "Status"] = "Recorded (no target)"  # nothing to compare with
+        else:
+            blood.loc[index, "Status"] = compare_with_target(number, target, row["Better if"], row["Target"])
+
+    return blood
+
+
+def compare_with_target(number, target, better_if, target_text):
+    """Return a status text that says whether a reading meets its target."""
+    if better_if == "higher":
+        return "Normal (on target)" if number >= target else "Below target"
+    # "< 120" means 120 itself does not count. A goal such as "≤ 190" does include 190.
+    if str(target_text).startswith("<"):
+        met = number < target
+    else:
+        met = number <= target
+    return "Normal (on target)" if met else "Above target"
+
+
 # --- Sections of the page ---
 
 def show_status_counts(blood):
@@ -59,7 +117,7 @@ def show_results_table(blood):
     """Filters, then the colour-coded table."""
     st.subheader("All results")
     values = value_column(blood)
-    st.caption(f"Sample taken: {values[values.find('(') + 1 : -1]}")
+    st.caption("Blood and urine results come from the lab report. Blood pressure and weight are the latest home readings.")
 
     filter1, filter2, filter3 = st.columns([3, 1, 2])
     panels = filter1.multiselect("Panel", list(blood["Panel"].unique()), placeholder="All panels")
@@ -84,6 +142,7 @@ def show_results_table(blood):
             "Panel": rows["Panel"],
             "Test": rows["Test"],
             "Value": rows[values].apply(to_text),
+            "Date": rows["Date"],
             "Unit": rows["Unit"].apply(to_text),
             "Lab range": [range_text(low, high) for low, high in zip(rows["Ref_Low"], rows["Ref_High"])],
             "Target": rows["Target"].apply(to_text),
@@ -209,21 +268,14 @@ def show_flagged_details(blood):
 
 
 def show_tests_to_do(blood, lab_log):
-    """Tests with no result on the blood report."""
+    """Tests with no result on the report and no reading in lab_log.csv."""
     st.subheader("Tests still to do")
-    to_do = blood[blood["Status"].isin(["Not tested", "Not recorded"])]
+    already_logged = lab_log.dropna(subset=["Value"])[LAB_LOG_TEST_COLUMN]
+    to_do = blood[blood["Status"].isin(["Not tested", "Not recorded"]) & ~blood["Test"].isin(already_logged)]
 
-    # Some of these (blood pressure) have since been measured at home, so say so.
-    latest = lab_log.sort_values("Date").groupby(LAB_LOG_TEST_COLUMN).last()
-    home_readings = []
-    for test in to_do["Test"]:
-        if test in latest.index:
-            reading = latest.loc[test, "Value"]
-            number = to_number(reading)
-            shown = reading if number is None else f"{number:g}"  # :g turns 129.0 into 129
-            home_readings.append(f"{shown} on {latest.loc[test, 'Date']:%d %b %Y}")
-        else:
-            home_readings.append("–")
+    if to_do.empty:
+        st.success("Every test has a result.")
+        return
 
     table = pd.DataFrame(
         {
@@ -232,22 +284,18 @@ def show_tests_to_do(blood, lab_log):
             "Status": to_do["Status"],
             "Target": to_do["Target"].apply(to_text),
             "Action": to_do["Action"].apply(to_text),
-            "Latest in lab log": home_readings,
         }
     )
     st.dataframe(table, hide_index=True, width="stretch")
 
 
-def get_trend_target(test, blood, profile):
+def get_trend_target(test, blood):
     """Return the target number for a test, or None if there is none."""
-    if test == "Body weight":
-        # The weight goal lives in profile.csv, not in blood_results.csv.
-        return to_number(get_profile_value(profile, "Goal weight (lb)"))
     match = blood[blood["Test"] == test]
     return None if match.empty else to_number(match.iloc[0]["Target (number)"])
 
 
-def show_trends(blood, lab_log, profile):
+def show_trends(blood, lab_log):
     """Line chart over time for any test measured on more than one date."""
     st.subheader("Trends")
 
@@ -265,7 +313,7 @@ def show_trends(blood, lab_log, profile):
     test = st.selectbox("Test", choices, index=default)
     points = readings[readings[LAB_LOG_TEST_COLUMN] == test].sort_values("Date")
     unit = to_text(points["Unit"].iloc[-1])
-    target = get_trend_target(test, blood, profile)
+    target = get_trend_target(test, blood)
 
     figure = go.Figure(
         go.Scatter(
@@ -297,12 +345,12 @@ def show_trends(blood, lab_log, profile):
 
 def show_labs(data):
     """Draw the whole Labs page, top to bottom."""
-    blood = data["blood_results"]
     lab_log = data["lab_log"]
+    blood = add_home_readings(data["blood_results"], lab_log, data["profile"])
 
     show_status_counts(blood)
     show_results_table(blood)
     show_key_markers(blood)
     show_flagged_details(blood)
     show_tests_to_do(blood, lab_log)
-    show_trends(blood, lab_log, data["profile"])
+    show_trends(blood, lab_log)

@@ -82,3 +82,27 @@ like "6-7", "Trace" or "Negative", so handle non-numeric values safely.
 
 Keep the code in a separate file for this page if that keeps app.py clean.
 ```
+
+## Prompt 2b (iteration)
+
+**What changed:** Blood pressure and body weight now show their latest `lab_log.csv` value and date
+in the main table, coloured green if on target and orange if not. They no longer count as missing.
+The body weight target is now "Goal weight (lb)" from `profile.csv` (lower is better).
+
+**Why:** The blood report has no result for these home measurements, so the page listed blood
+pressure as still to do even though it had readings, and the weight goal showed as "TO CONFIRM".
+
+**Prompt:**
+
+```text
+Prompt 2b (iteration): two fixes on the Labs page.
+
+1. A test should not appear in "Tests still to do" if lab_log.csv already
+   has a value for it (e.g. BP systolic, BP diastolic, Body weight). For
+   those, show the latest lab_log value and date in the main table and
+   colour the status by comparing it to the target.
+2. For Body weight, use "Goal weight (lb)" from profile.csv as the target
+   (lower is better) instead of "TO CONFIRM".
+
+Log this in PROMPTS.md as "Prompt 2b (iteration)" with what changed and why.
+```
