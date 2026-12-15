@@ -1,0 +1,57 @@
+Category,Marker,Score,Ref_Low,Ref_High,Status,Meaning,Action
+Overall,Rych Index (gut health score),44,,,,Non-ideal,Overall gut score out of 100
+Overall,Shannon diversity,4.534,2.17,4.58,Optimal,Diversity near top of healthy range,Keep eating a wide variety of plants
+Overall,Antibiotic recovery potential,69.237,65.14,88.66,Optimal,Good resilience after antibiotics,
+Overall,Antibiotic resistance genes,None detected,,,Optimal,All ~90 antibiotics tested: sensitive,
+SCFA,Acetate,66.143,71.72,88.54,Low,Fibre-fermentation output,More varied fermentable fibre
+SCFA,Propionate,54.5,53.96,68.416,Optimal,,
+SCFA,Butyrate,38.009,59.94,71.932,Low,Key anti-inflammatory gut fuel; low despite good butyrate producers,"Legumes, cooled rice/potato, oats, onion, garlic, vegetables"
+SCFA,Isobutyric acid,43.367,63.2,78.218,Low,,
+SCFA,Valeric acid,34.375,71.05,98.24,Low,,
+SCFA,Isovaleric acid,40.568,48.48,63.065,Low,,
+SCFA,2-Methylbutyric acid,48.893,25.36,62.06,Optimal,,
+SCFA,Formate,56.809,61.58,74.429,Low,,
+SCFA,Caproate,18.019,43.31,71.124,Low,,
+Vitamin production,Vitamin B1,48.881,42.12,58.616,Optimal,,
+Vitamin production,Vitamin B2,41.43,41.02,52.14,Optimal,,
+Vitamin production,Vitamin B3,40.502,44.38,58.94,Low,,"Dietary sources: fish, chicken, peanuts"
+Vitamin production,Vitamin B5,56.953,47.76,73.65,Optimal,,
+Vitamin production,Vitamin B6,35.282,44.32,57.356,Low,,"Dietary sources: fish, chicken, banana, chickpeas"
+Vitamin production,Vitamin B7,53.72,48.32,60.8,Optimal,,
+Vitamin production,Vitamin B9,59.033,46.97,60.22,Optimal,,
+Vitamin production,Vitamin B12,44.514,47.98,61.484,Low,"Blood B12 = 312 (normal, lower half)","Fish, eggs, dairy; recheck if symptoms"
+Vitamin production,Vitamin C,6.095,29.26,65.68,Low,Comes mainly from diet anyway,"Guava, amla/gooseberry, citrus, peppers"
+Neurotransmitter,Acetylcholine,30.913,26.2,37.98,Optimal,,
+Neurotransmitter,Dopamine,52.205,48.54,62.288,Optimal,,
+Neurotransmitter,Epinephrine,32.588,26.33,38.85,Optimal,,
+Neurotransmitter,GABA,46.057,52.71,65.62,Low,"Modelled potential, limited clinical meaning",
+Neurotransmitter,Glutamate,63.2,58.31,73.368,Optimal,,
+Neurotransmitter,Histamine,38.082,39.26,49.528,Low,,
+Neurotransmitter,Norepinephrine,25.723,18.63,28.878,Optimal,,
+Neurotransmitter,Serotonin,24.843,46.34,66.26,Low,Modelled potential,
+Neurotransmitter,Tryptamine,25.191,20.18,33.34,Optimal,,
+Neurotransmitter,Tryptophan,26.9,40.71,90.71,Low,,
+Macronutrient metabolism,Carbohydrate metabolism,25.498,29.75,42.366,Low,Microbes under-fed on fermentable fibre,"Cut refined carbs, NOT fibre"
+Macronutrient metabolism,Fat metabolism,48.982,40.9,57.068,Optimal,,
+Macronutrient metabolism,Protein metabolism,63.757,46.2,61.9,High (atypical),High protein fermentation,No red meat; favour lean/plant protein with fibre
+Gut function,Intestinal motility,73.678,62.84,82.702,Optimal,,
+Gut function,Mineral bioavailability,15.634,35.94,52.76,Low,"Fits low Vit D, low-normal calcium, low-normal MCH",Check ferritin; Vit D3 per doctor
+Intolerance management,Lactose,54.388,49.64,,Optimal,Ref_Low = optimal threshold,
+Intolerance management,Fructose,61.874,56.78,,Optimal,,
+Intolerance management,Gluten,66.8,59.44,,Optimal,,
+Intolerance management,Histamine,67.67,45.64,,Optimal,,
+Endurance,Aerobic endurance,45.113,59.8,,Low,Ref_Low = optimal threshold,Regular cardio
+Endurance,Physical endurance,38.057,46.22,,Low,,Strength training 2-3x/week
+Health indicator,Microplastic exposure,46.531,46.07,69.08,Moderate risk,Range shown = moderate-risk band,Avoid heating food in plastic
+Health indicator,Prone to fatigue,43.076,45.545,69.84,Low risk,Range shown = moderate-risk band,
+Health indicator,Gut inflammation,47.364,41.445,70.29,Moderate risk,Range shown = moderate-risk band,"Anti-inflammatory diet, no refined sugar; track hs-CRP"
+Health indicator,Leaky gut,51.877,42.745,73.66,Moderate risk,Range shown = moderate-risk band,"Fibre diversity, fermented foods"
+Health indicator,TMAO production,29.213,26.895,50.64,Moderate risk,Heart-risk metabolite; rises with red meat/eggs,No red meat
+Disease pattern similarity (%),Hypertension,20.581,,,Top flag,"Similarity to disease microbiome, not a diagnosis",Track blood pressure
+Disease pattern similarity (%),Type 2 diabetes,20.559,,,Top flag,Blood HbA1c 5.5 (borderline),No refined sugar; retest HbA1c
+Disease pattern similarity (%),Non-alcoholic fatty liver,21.275,,,Top flag,Blood liver enzymes normal,
+Disease pattern similarity (%),Obesity,10.756,,,Lower,,
+Disease pattern similarity (%),Constipation,9.914,,,Lower,,
+Disease pattern similarity (%),Irritable bowel syndrome,9.518,,,Lower,,
+Disease pattern similarity (%),Inflammatory bowel disease,1.253,,,Low,,
+Disease pattern similarity (%),Rheumatoid arthritis,1.347,,,Low,,

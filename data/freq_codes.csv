@@ -1,0 +1,7 @@
+Code,Meaning,Max servings / week,Report's wording
+NEVER,Do not include,0,Avoid
+WEEKLY,At most once a week,1,(personal cap)
+E3D,Once every 3 days,2,Every 3 days
+EOD,Every other day,4,Every other day
+DAILY,"Daily (schedule it, don't just allow it)",7,Daily
+FREE,"No cap (water, cooking basics)",99,

@@ -1,0 +1,276 @@
+ID,Food,Category,Report P1 (wk 1-2),Report P2 (wk 3-10),Report P3 (wk 11+),FINAL P1,FINAL P2,FINAL P3,Override reason,Personal note,Flags,Source
+F001,Amaranth,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F002,Artichoke,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F003,Ash gourd,Vegetables,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F004,Asparagus,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F005,Beetroot,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F006,Bitter gourd,Vegetables,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,,Gut report chart
+F007,Brinjal,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F008,Broccoli,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F009,Brussels sprouts,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F010,Burdock root,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F011,Cabbage,Vegetables,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,,Gut report chart
+F012,Capsicum,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F013,Carrot,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F014,Cauliflower,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F015,Celery,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F016,Chicory,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F017,Cucumber,Vegetables,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,,Gut report chart
+F018,Dandelion,Vegetables,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F019,Drumstick,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F020,Fennel,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F021,French beans,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F022,Green chillies,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F023,Green peas,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F024,Horseradish,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F025,Indian round gourd,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F026,Jalapeno pepper,Vegetables,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F027,Kale,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F028,Kimchi,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Fermented: fine with meals,,Gut report chart
+F029,Okra (ladies finger),Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F030,Leek,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F031,Mushrooms,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F032,Mustard greens,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F033,Nopales,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F034,Onion,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F035,Pointed gourd,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F036,Potato,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Small portions; cooled potato adds resistant starch,SMALL_PORTION,Gut report chart
+F037,Pumpkin,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F038,Radishes,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F039,Rhubarb,Vegetables,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F040,Ridge gourd,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F041,Sauerkraut,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Fermented: fine with meals,,Gut report chart
+F042,Seaweed (laminaria),Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F043,Snake gourd,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F044,Spinach,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F045,Sugarcane,Vegetables,Every other day,Every other day,Every 3 days,NEVER,NEVER,NEVER,Refined-sugar goal,Skip: refined-sugar goal,,Gut report chart; blood-work/personal override
+F046,Sweet corn,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,SMALL_PORTION,Gut report chart
+F047,Sweet potato,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F048,Turnips,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F049,Wakame,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F050,Watercress,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F051,Yam,Vegetables,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F052,Apple,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F053,Apricot,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F054,Avocado,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F055,Balsam apple,Fruits,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F056,Banana,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,SMALL_PORTION,Gut report chart
+F057,Blackberry,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F058,Blackcurrant,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F059,Blueberry,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F060,Camu camu,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F061,Cherry,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F062,Chokeberry,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F063,Cloudberry,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F064,Cranberry,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F065,Custard apple,Fruits,Every other day,Every other day,Every 3 days,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F066,Dates,Fruits,Every other day,Every other day,Every 3 days,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F067,Dragon fruit,Fruits,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F068,Elderberry,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F069,Gooseberry (amla),Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F070,Grapefruit,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F071,Green grapes,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F072,Guava,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F073,Jackfruit,Fruits,Daily,Every other day,Every other day,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F074,Java plum,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F075,Kiwi,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F076,Lemon,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F077,Lingonberries,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F078,Litchi,Fruits,Every other day,Every other day,Every 3 days,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F079,Longan,Fruits,Every other day,Every other day,Every 3 days,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F080,Mango,Fruits,Every other day,Every other day,Every 3 days,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F081,Mangosteen,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F082,Mulberry,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F083,Muskmelon,Fruits,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,,Gut report chart
+F084,Myrobalan plum,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F085,Olive,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F086,Orange,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F087,Papaya,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F088,Pear,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F089,Persimmon,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F090,Pineapple,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F091,Plum,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F092,Pomegranate,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F093,Raisins,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F094,Raspberry (black),Fruits,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,,Gut report chart
+F095,Red grapes,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F096,Sapota (chikoo),Fruits,Every other day,Every other day,Every 3 days,E3D,E3D,E3D,"Sugar-dense: capped at every 3 days, small portion (HbA1c 5.5, no-sugar goal)","Sugar-dense: small portion (HbA1c 5.5, no-sugar goal)",SMALL_PORTION,Gut report chart; blood-work/personal override
+F097,Strawberry,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F098,Tomato,Fruits,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F099,Watermelon,Fruits,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F100,Adzuki beans,Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F101,Black beans,Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F102,Broad beans,Pulses & legumes,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F103,Chickpeas,Pulses & legumes,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F104,Cowpea,Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F105,Lentils,Pulses & legumes,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F106,Lupin seeds,Pulses & legumes,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F107,Mung bean,Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F108,Navy bean,Pulses & legumes,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F109,Pinto beans,Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F110,Red lentils (masoor),Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F111,Soyabean,Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid,THYROID_SPACING,Gut report chart
+F112,Tempeh,Pulses & legumes,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid,THYROID_SPACING,Gut report chart
+F113,Barley,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F114,Black rice,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F115,Brown rice,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F116,Buckwheat,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F117,Coix seeds,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F118,Corn,Cereals,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,SMALL_PORTION,Gut report chart
+F119,Durum wheat,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F120,Finger millet (ragi),Cereals,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,"Swap for jowar, bajra, kodo or little millet",,Gut report chart
+F121,Foxtail millet,Cereals,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,"Swap for jowar, bajra, kodo or little millet",,Gut report chart
+F122,Kamut,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F123,Kodo millet,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F124,Oat bran,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,Keep 4+ h away from Synthroid; add gradually (GLP-1),FIBRE_RAMP; THYROID_SPACING,Gut report chart
+F125,Oats,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F126,Quinoa,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F127,Resistant-starch brown rice,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F128,Rice,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Small portions (fewer refined carbs),SMALL_PORTION,Gut report chart
+F129,Rice bran,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,Keep 4+ h away from Synthroid; add gradually (GLP-1),FIBRE_RAMP; THYROID_SPACING,Gut report chart
+F130,Rye,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F131,Sorghum (jowar),Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F132,Wheat,Cereals,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F133,Wheat bran,Cereals,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid; add gradually (GLP-1),FIBRE_RAMP; THYROID_SPACING,Gut report chart
+F134,Butter,Fats & oils,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,Use ghee or mustard/sesame/rice-bran oil instead,,Gut report chart
+F135,Canola oil,Fats & oils,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F136,Coconut oil,Fats & oils,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F137,Ghee,Fats & oils,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F138,Lard,Fats & oils,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F139,Mustard oil,Fats & oils,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F140,Olive oil,Fats & oils,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F141,Perilla oil,Fats & oils,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F142,Rice bran oil,Fats & oils,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F143,Soyabean oil,Fats & oils,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F144,Tuna oil,Fats & oils,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F145,Bay leaf,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F146,Black pepper,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F147,Cardamom,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F148,Cayenne pepper,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F149,Chives,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F150,Cilantro,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F151,Cinnamon,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F152,Cinnamon oil,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F153,Cloves,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F154,Coriander,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F155,Cumin,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F156,Curry leaves,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F157,Fenugreek leaves,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F158,Fenugreek seeds,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F159,Galangal,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F160,Garlic,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F161,Garlic oil,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F162,Ginger,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F163,Lemon grass,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F164,Mango ginger,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F165,Mint leaves,Herbs & condiments,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F166,Mustard seeds,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F167,Oregano,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F168,Peppermint,Herbs & condiments,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F169,Red chilli,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F170,Rosemary,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F171,Saffron,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F172,Sage,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F173,Sichuan peppercorns,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F174,Thyme,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F175,Turmeric,Herbs & condiments,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,Anti-inflammatory; pair with black pepper,,Gut report chart
+F176,Vanilla,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F177,Wasabi,Herbs & condiments,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F178,Beef,"Egg, meat & fish",Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,Avoid: TMAO + uric acid,HIGH_PURINE; TMAO,Gut report chart
+F179,Catla,"Egg, meat & fish",Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F180,Chicken,"Egg, meat & fish",Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Preferred protein,,Gut report chart
+F181,Clam,"Egg, meat & fish",Every other day,Every other day,Every 3 days,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F182,Crab,"Egg, meat & fish",Every other day,Every other day,Every 3 days,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F183,Crayfish,"Egg, meat & fish",Every other day,Every other day,Every 3 days,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F184,Egg,"Egg, meat & fish",Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,TMAO,Gut report chart
+F185,Goat,"Egg, meat & fish",Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,Avoid: TMAO + uric acid,HIGH_PURINE; TMAO,Gut report chart
+F186,Haddock,"Egg, meat & fish",Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F187,Mackerel,"Egg, meat & fish",Every other day,Every other day,Every 3 days,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F188,Mussels,"Egg, meat & fish",Every other day,Every other day,Every 3 days,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F189,Oysters,"Egg, meat & fish",Avoid,Avoid,Every 3 days,NEVER,NEVER,WEEKLY,Avoid list + uric acid: P3 capped weekly,Avoid (also uric acid),HIGH_PURINE,Gut report chart; blood-work/personal override
+F190,Pork,"Egg, meat & fish",Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,Avoid: TMAO + uric acid,HIGH_PURINE; TMAO,Gut report chart
+F191,Prawns,"Egg, meat & fish",Every 3 days,Every 3 days,Every other day,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F192,Rohu,"Egg, meat & fish",Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F193,Salmon,"Egg, meat & fish",Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,"Preferred fish (omega-3, lower purine)",,Gut report chart
+F194,Sardine,"Egg, meat & fish",Every other day,Every other day,Every 3 days,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F195,Sheep (mutton),"Egg, meat & fish",Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,Avoid: TMAO + uric acid,HIGH_PURINE; TMAO,Gut report chart
+F196,Shrimp,"Egg, meat & fish",Every 3 days,Every 3 days,Every other day,WEEKLY,WEEKLY,WEEKLY,Uric acid 7.3 (blood): capped at 1x/week; shellfish + sardine/mackerel ≤1 serving/week combined,Uric acid 7.3: limit to ~1x/week,HIGH_PURINE,Gut report chart; blood-work/personal override
+F197,Trout,"Egg, meat & fish",Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,"Preferred fish (omega-3, lower purine)",,Gut report chart
+F198,Tuna,"Egg, meat & fish",Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F199,Turkey,"Egg, meat & fish",Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Preferred protein,,Gut report chart
+F200,Aloe vera,Supplements,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F201,Ashitaba,Supplements,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,,Gut report chart
+F202,Ashwagandha,Supplements,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F203,Astragalus,Supplements,Avoid,Avoid,Every 3 days,NEVER,NEVER,E3D,,,,Gut report chart
+F204,Ginseng,Supplements,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F205,Liquorice,Supplements,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F206,Nettle,Supplements,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F207,Psyllium husk,Supplements,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid; add gradually (GLP-1),FIBRE_RAMP; THYROID_SPACING,Gut report chart
+F208,Spirulina,Supplements,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F209,Almond,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F210,Baru almonds,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F211,Brazil nut,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F212,Cashew nut,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F213,Chestnut,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F214,Chia seeds,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,Keep 4+ h away from Synthroid; add gradually (GLP-1),FIBRE_RAMP; THYROID_SPACING,Gut report chart
+F215,Flax seeds,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid; add gradually (GLP-1),FIBRE_RAMP; THYROID_SPACING,Gut report chart
+F216,Flaxseed oil,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F217,Grape seeds,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F218,Peanuts (ground nuts),Nuts & seeds,Daily,Every other day,Every other day,DAILY,EOD,EOD,,,,Gut report chart
+F219,Hazelnut,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F220,Hemp seeds,Nuts & seeds,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F221,Pistachio,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F222,Poppy seeds,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F223,Rapeseed,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F224,Sesame oil,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F225,Sesame seeds,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F226,Walnut,Nuts & seeds,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F227,Beer,Drinks,Avoid,Avoid,Every 3 days,NEVER,NEVER,NEVER,Uric acid 7.3: avoid in all phases,Avoid in all phases (uric acid 7.3),HIGH_PURINE,Gut report chart; blood-work/personal override
+F228,Black tea,Drinks,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,THYROID_SPACING,Gut report chart
+F229,Coffee,Drinks,Every 3 days,Every 3 days,Every other day,NEVER,NEVER,NEVER,You don't drink coffee,N/A: does not drink coffee,,Gut report chart; blood-work/personal override
+F230,Gin,Drinks,Daily,Every other day,Every other day,NEVER,NEVER,WEEKLY,"Report error ('daily'); no alcohol in P1, no spirits in P2 (Rule R15)",IGNORE report: treat as Avoid in Phase 1 (report also says no alcohol in P1); alcohol raises uric acid,HIGH_PURINE,Gut report chart; blood-work/personal override
+F231,Green tea,Drinks,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,THYROID_SPACING,Gut report chart
+F232,Kombucha,Drinks,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F233,Oolong tea,Drinks,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,THYROID_SPACING,Gut report chart
+F234,Red wine,Drinks,Every 3 days,Every 3 days,Every other day,NEVER,E3D,E3D,No alcohol in Phase 1 (report guideline); optional only after,Optional only; alcohol raises uric acid,HIGH_PURINE,Gut report chart; blood-work/personal override
+F235,Tender coconut water,Drinks,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F236,Cow milk,Milk & fermented,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,THYROID_SPACING,Gut report chart
+F237,Buttermilk,Milk & fermented,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F238,Camel milk,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F239,Cheese,Milk & fermented,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F240,Fermented soy milk,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid,THYROID_SPACING,Gut report chart
+F241,Goat milk,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F242,Kefir,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,"Plain, unsweetened",,Gut report chart
+F243,Natto,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid,THYROID_SPACING,Gut report chart
+F244,Sheep cheese,Milk & fermented,Every 3 days,Every 3 days,Every other day,E3D,E3D,EOD,,,,Gut report chart
+F245,Sheep milk,Milk & fermented,Daily,Every other day,Every other day,E3D,E3D,E3D,Report's 'daily' is impractical; treated like cow milk,Impractical; ignore 'daily' tag,,Gut report chart; blood-work/personal override
+F246,Skyr (Greek-style yogurt),Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,"Plain, unsweetened only; OK from Phase 1",,Gut report chart
+F247,Soya milk,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Keep 4+ h away from Synthroid,THYROID_SPACING,Gut report chart
+F248,Whey protein,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,Good protein top-up on low-appetite days,,Gut report chart
+F249,Yak milk,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,,,Gut report chart
+F250,Yogurt / curd,Milk & fermented,Every other day,Every other day,Every 3 days,EOD,EOD,E3D,,"Plain, unsweetened, live cultures; OK from Phase 1",,Gut report chart
+F251,"Refined sugar, desserts, sweets, mithai",Sugar & sweets,(not in chart),(not in chart),(not in chart),NEVER,NEVER,NEVER,Rule R05; your decision + nutritionist,"Swap: fruit + nuts, or 1-2 squares 85% dark chocolate",ADDED_SUGAR,Added
+F252,Fruit juice & sweetened drinks,Sugar & sweets,(not in chart),(not in chart),(not in chart),NEVER,NEVER,NEVER,Rule R05: fructose raises uric acid + HbA1c,Whole fruit instead,ADDED_SUGAR,Added
+F253,Fizzy drinks / soda,Sugar & sweets,(not in chart),(not in chart),(not in chart),NEVER,NEVER,NEVER,Rule R14,,ADDED_SUGAR,Added
+F254,Flavoured / sweetened yogurt,Sugar & sweets,(not in chart),(not in chart),(not in chart),NEVER,NEVER,NEVER,10-15 g added sugar per cup,"Plain, unsweetened, live cultures only",ADDED_SUGAR,Added
+F255,Artificial sweeteners,Sugar & sweets,(not in chart),(not in chart),(not in chart),NEVER,NEVER,WEEKLY,Rule R06,,,Added
+F256,Dark chocolate 85%,Sugar & sweets,(not in chart),(not in chart),(not in chart),E3D,E3D,E3D,Rule R27,1-2 squares as a craving swap,,Added
+F257,Processed & packaged foods,Processed,(not in chart),(not in chart),(not in chart),NEVER,NEVER,E3D,Rule R14,"Includes packaged masalas, sauces, ketchup, 'healthy' bars",ADDED_SUGAR,Added
+F258,Fried food,Processed,(not in chart),(not in chart),(not in chart),NEVER,NEVER,E3D,Rule R14,,,Added
+F259,"Bakery items (bread, biscuits, cakes)",Processed,(not in chart),(not in chart),(not in chart),NEVER,NEVER,E3D,Rule R14,,ADDED_SUGAR,Added
+F260,Restaurant / takeout meals,Processed,(not in chart),(not in chart),(not in chart),NEVER,NEVER,E3D,Rule R14,Planner never schedules one in P1-P2,,Added
+F261,"Other spirits (whisky, vodka, rum)",Drinks,(not in chart),(not in chart),(not in chart),NEVER,NEVER,WEEKLY,Rule R15; uric acid,,,Added
+F262,Water,Drinks,(not in chart),(not in chart),(not in chart),FREE,FREE,FREE,Rule R20,2.5-3 L/day (Daily_Targets),,Added
+F263,Infused water (phase recipe),Drinks,(not in chart),(not in chart),(not in chart),DAILY,DAILY,DAILY,Gut report daily plan,"On waking, 150 ml: see Daily_Routine",,Added
+F264,Bedtime herbal drink (phase recipe),Drinks,(not in chart),(not in chart),(not in chart),DAILY,DAILY,DAILY,Gut report daily plan,150 ml: see Daily_Routine,,Added
+F265,"Organ meat (liver, kidney)","Egg, meat & fish",(not in chart),(not in chart),(not in chart),NEVER,NEVER,NEVER,Very high purine; uric acid 7.3,,HIGH_PURINE; TMAO,Added
+F266,Paneer,Milk & fermented,(not in chart),(not in chart),(not in chart),E3D,E3D,EOD,Not in chart,Treated like cheese,,Added
+F267,Tofu,Pulses & legumes,(not in chart),(not in chart),(not in chart),EOD,EOD,E3D,Not in chart; follows Soyabean,Dinner only: keep 4+ h away from Synthroid,THYROID_SPACING,Added
+F268,Pearl millet (bajra),Cereals,(not in chart),(not in chart),(not in chart),E3D,E3D,EOD,Not in chart; set like jowar,Recommended ragi swap,,Added
+F269,Little millet,Cereals,(not in chart),(not in chart),(not in chart),E3D,E3D,EOD,Not in chart; set like jowar,Recommended ragi swap,,Added
+F270,Barnyard millet,Cereals,(not in chart),(not in chart),(not in chart),E3D,E3D,EOD,Not in chart; set like other millets,Used in the report's Phase 3 meal plan,,Added
+F271,Red rice,Cereals,(not in chart),(not in chart),(not in chart),E3D,E3D,EOD,Not in chart; set like brown rice,Used in the report's meal plans; small portion,,Added
+F272,Kidney beans (rajma),Pulses & legumes,(not in chart),(not in chart),(not in chart),EOD,EOD,E3D,Not in chart; set like pinto/black beans,Used in the report's meal plans,,Added
+F273,Ivy gourd (tindora),Vegetables,(not in chart),(not in chart),(not in chart),EOD,EOD,E3D,Not in chart; set like other gourds,Used in the report's meal plans,,Added
+F274,Gongura (sorrel leaves),Vegetables,(not in chart),(not in chart),(not in chart),E3D,E3D,EOD,Not in chart; set conservatively,Used in the report's gongura chicken biryani,,Added
+F275,Coconut (fresh),Fats & oils,(not in chart),(not in chart),(not in chart),E3D,E3D,EOD,Not in chart; set like coconut oil,"Chutney, stew, sundal topping",,Added

@@ -1,0 +1,94 @@
+Group,Species,Abundance_pct,Healthy_Low,Healthy_High,Status,Note
+Foundation,Agathobaculum butyriciproducens,0.118,0.005,0.099,High,Butyrate producer
+Foundation,Alistipes finegoldii,0.061,0.005,0.073,Healthy,
+Foundation,Alistipes putredinis,0.113,0.002,0.699,Healthy,
+Foundation,Alistipes shahii,0.052,0.009,0.134,Healthy,
+Foundation,Anaerostipes hadrus,0.115,0.008,0.239,Healthy,Butyrate producer
+Foundation,Bacteroides caccae,0.187,0.017,0.914,Healthy,
+Foundation,Bacteroides dorei,0.512,0.008,0.909,Healthy,
+Foundation,Bacteroides ovatus,0.347,0.014,0.658,Healthy,
+Foundation,Bacteroides stercoris,0.583,0.022,1.199,Healthy,
+Foundation,Bacteroides thetaiotaomicron,0.211,0.032,0.909,Healthy,
+Foundation,Bacteroides uniformis,0.266,0.038,0.862,Healthy,
+Foundation,Bacteroides vulgatus,0.999,0.081,3.614,Healthy,
+Foundation,Barnesiella intestinihominis,0.075,0.005,0.251,Healthy,
+Foundation,Bifidobacterium adolescentis,0.398,0.016,1.902,Healthy,Beneficial; fed by fibre
+Foundation,Bifidobacterium longum,0.089,0.013,1.845,Healthy,Beneficial; fed by fibre and yogurt
+Foundation,Blautia obeum,0.507,0.021,0.219,Very high,
+Foundation,Blautia wexlerae,0.764,0.023,0.328,High,
+Foundation,Collinsella aerofaciens,0.736,0.035,0.947,Healthy,
+Foundation,Coprococcus catus,0.94,0.013,0.337,High,Butyrate producer
+Foundation,Coprococcus comes,2.287,0.049,0.66,High,Butyrate producer
+Foundation,Dorea formicigenerans,0.494,0.02,0.265,High,
+Foundation,Dorea longicatena,2.554,0.088,1.149,High,Among top 5 bacteria
+Foundation,Eubacterium eligens,1.187,0.047,1.23,Healthy,
+Foundation,Eubacterium hallii,0.186,0.006,0.095,High,Butyrate producer
+Foundation,Faecalibacterium prausnitzii,4.872,0.262,4.375,High,Top anti-inflammatory butyrate producer - a strength
+Foundation,Fusicatenibacter saccharivorans,0.146,0.012,0.238,Healthy,
+Foundation,Gemmiger formicilis,1.121,0.033,0.753,High,
+Foundation,Odoribacter splanchnicus,0.078,0.003,0.314,Healthy,
+Foundation,Parabacteroides distasonis,0.177,0.015,0.599,Healthy,
+Foundation,Parabacteroides merdae,0.145,0.016,0.405,Healthy,
+Foundation,Prevotella copri,20.311,28.407,78.341,Very low,Most abundant species; other Prevotella spp. also high (~9.5%)
+Foundation,Roseburia faecis,1.442,0.104,2.195,Healthy,Butyrate producer
+Foundation,Roseburia intestinalis,2.165,0.037,2.826,Healthy,Butyrate producer
+Foundation,Roseburia inulinivorans,1.741,0.11,2.432,Healthy,Butyrate producer
+Foundation,Ruminococcus bromii,0.282,0.003,0.409,Healthy,Resistant-starch degrader
+Foundation,Ruminococcus torques,0.117,0.005,0.112,High,Mucus degrader; slightly high
+Foundation,Akkermansia muciniphila,0.023,0.01,0.24,Healthy,Gut-lining health; fed by polyphenols
+Top abundant,Prevotella sp. Marseille-P4119,5.196,0.136,0.572,Very high,Plant/fibre-associated
+Top abundant,Prevotella sp. 885,4.818,0.116,0.5,Very high,Plant/fibre-associated
+Top abundant,Methanobrevibacter smithii (archaea),0.152,0.001,0.026,Very high,Methane producer; archaea overall 0.178% (elevated)
+Pathogen - Primary bacterial,Campylobacter jejuni,0.004,0.002,0.007,Safe,
+Pathogen - Primary bacterial,Clostridioides difficile,0.054,0.01,0.045,Above average (watch),DNA detection only; common silent carriage. Matters only with persistent diarrhoea - tell doctor then
+Pathogen - Primary bacterial,Escherichia coli,0.423,0.05,0.961,Safe,
+Pathogen - Primary bacterial,Helicobacter pylori,0.001,0.002,0.007,Safe,Essentially absent - good (H. pylori can impair levothyroxine absorption)
+Pathogen - Primary bacterial,Salmonella enterica,0.018,0.004,0.038,Safe,
+Pathogen - Primary bacterial,Shigella dysenteriae,0.001,0.002,0.006,Safe,
+Pathogen - Primary bacterial,Vibrio cholerae,0.011,0.004,0.022,Safe,
+Pathogen - Opportunistic,Bacillus cereus,0.006,0.002,0.012,Safe,
+Pathogen - Opportunistic,Enterococcus faecalis,0.004,0.002,0.01,Safe,
+Pathogen - Opportunistic,Pseudomonas aeruginosa,0.026,0.005,0.027,Safe,
+Pathogen - Opportunistic,Staphylococcus aureus,0.022,0.003,0.026,Safe,
+Pathogen - Opportunistic,Streptococcus pneumoniae,0.008,0.002,0.025,Safe,
+Pathogen - Autoimmune trigger,Citrobacter freundii,0.004,0.002,0.005,Safe,
+Pathogen - Autoimmune trigger,Klebsiella pneumoniae,0.091,0.013,0.207,Safe,
+Pathogen - Protozoa,Blastocystis hominis,0.005,0.002,0.004,Above average (watch),"Often harmless, found in healthy guts. Matters only with GI symptoms"
+Pathogen - Fungi/Worms/other protozoa,"Candida, Aspergillus, Giardia, Entamoeba, worms etc.",0,,,Not detected,
+Probiotic,Lactobacillus acidophilus,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Lacticaseibacillus casei,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Lactobacillus caucasicus,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Lactobacillus gasseri,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Lactobacillus jensenii,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Lactobacillus johnsonii,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Lactiplantibacillus plantarum,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Levilactobacillus brevis,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Limosilactobacillus fermentum,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Bifidobacterium lactis,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Bacillus clausii,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Bacillus coagulans,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Bacillus indicus,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Bacillus subtilis,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Leuconostoc mesenteroides,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Pediococcus acidilactici,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Saccharomyces boulardii,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Saccharomyces cerevisiae,,,,Absent - supplementation suggested,Mostly food/supplement-derived strains; absence is common. Yogurt/kefir/kimchi (Phase 2+) or an optional multi-strain probiotic
+Probiotic,Lactobacillus bulgaricus,,,,Low optimal - follow diet,
+Probiotic,Lactobacillus crispatus,,,,Low optimal - follow diet,
+Probiotic,Lacticaseibacillus paracasei,,,,Low optimal - follow diet,
+Probiotic,Lactobacillus pentosus,,,,Low optimal - follow diet,
+Probiotic,Ligilactobacillus salivarius,,,,Low optimal - follow diet,
+Probiotic,Enterococcus faecium,,,,High optimal,
+Probiotic,Lactobacillus lactis,,,,Optimal - continue,
+Probiotic,Lactobacillus delbrueckii,,,,Optimal - continue,
+Probiotic,Lactobacillus helveticus,,,,Optimal - continue,
+Probiotic,Lacticaseibacillus rhamnosus,,,,Optimal - continue,
+Probiotic,Limosilactobacillus reuteri,,,,Optimal - continue,
+Probiotic,Bifidobacterium animalis,,,,Optimal - continue,
+Probiotic,Bifidobacterium bifidum,,,,Optimal - continue,
+Probiotic,Bifidobacterium breve,,,,Optimal - continue,
+Probiotic,Bifidobacterium infantis,,,,Optimal - continue,
+Probiotic,Clostridium butyricum,,,,Optimal - continue,
+Probiotic,Lactococcus lactis,,,,Optimal - continue,
+Probiotic,Streptococcus salivarius,,,,Optimal - continue,
+Probiotic,Streptococcus thermophilus,,,,Optimal - continue,

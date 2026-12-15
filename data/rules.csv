@@ -1,0 +1,30 @@
+ID,Type,Area,Rule,Detail,Why_Source,Phases,Priority
+R01,Must,Medication,"Take Synthroid 75 mcg on waking, empty stomach, plain water only",Wait 30-60+ min before food or tea; current 4-5 h gap is ideal,Blood: TSH 9.4,All,1
+R02,Must,Medication,"Take Synthroid every day, including while travelling",Missed doses during travel likely raised TSH,Blood: TSH 9.4,All,1
+R03,Must,Medication,"Keep soy, high-fibre foods, calcium/iron/multivitamin, antacids 4+ h away from Synthroid",,Blood: thyroid,All,1
+R04,Must,Medication,Stay on the same levothyroxine brand (Synthroid); retest TSH 6 wks after any brand switch,,Blood: thyroid,All,2
+R05,Don't,Sugar,"No refined sugar, desserts, sweets, sweetened drinks or fruit juice","Check labels: chai sugar, ketchup, sauces, flavoured yogurt, bars","Blood: HbA1c 5.5, uric acid 7.3; Gut: inflammation",All,1
+R06,Limit,Sugar,Go easy on artificial sweeteners,Report restricts them; may disturb gut bacteria,Gut report,All,3
+R07,Don't,Protein,"No red meat (beef, pork, goat, mutton) or oysters in Phases 1-2",Phase 3: once every 3 days at most,"Gut: TMAO, high protein fermentation; Blood: uric acid","1,2",1
+R08,Limit,Protein,"Shellfish, sardines, mackerel ~1x/week","Prefer chicken, turkey, salmon, trout, eggs, legumes",Blood: uric acid 7.3,All,2
+R09,Must,Protein,"Protein first at every meal, ~25-35 g per meal (~1.2 g/kg/day)",Protects muscle while losing weight on GLP-1,"GLP-1, knees/back",All,1
+R10,Do,Protein,Use a whey shake when appetite is too low to hit protein,,GLP-1,All,3
+R11,Must,Fibre,"Cut refined carbs, NOT fibre: keep legumes, vegetables, millets, whole fruit",Microbes are under-fed on fermentable fibre,"Gut: low carb metabolism, low butyrate",All,1
+R12,Do,Fibre,Increase fibre gradually over 2-3 weeks,Avoids bloating/nausea/constipation on GLP-1,GLP-1,All,2
+R13,Do,Plate,"Plate: 1/2 vegetables, 1/4+ protein, small portion of whole-grain/starchy carbs",,Gut report plate method,All,2
+R14,Don't,Processed,"No processed/packaged food, fried food, bakery items, restaurant food, fizzy drinks",,Gut report Phase 1-2 guidelines,"1,2",1
+R15,Don't,Alcohol,No alcohol in Phase 1; no beer or spirits in Phase 2,Red wine at most 1-2x/week in Phase 2; alcohol raises uric acid,Gut report; Blood: uric acid,"1,2",2
+R16,Don't,Foods,"Avoid in Phases 1-2: butter, ragi, foxtail millet, mint, peppermint, ash gourd, jalapeno, dandelion, balsam apple, dragon fruit, astragalus",,Gut report food chart,"1,2",2
+R17,Do,Fermented,"Plain yogurt/curd, skyr, kefir every other day from Phase 1","Phase 2: add kimchi, sauerkraut, natto; optional multi-strain probiotic",Gut: absent Lactobacillus/Bacillus strains,All,2
+R18,Do,Fermented,Phase 3: kefir/kombucha/kanji 2x/week; kimchi/sauerkraut/brine pickles 3-4x/week,,Gut report Phase 3 guidelines,3,3
+R19,Do,Anti-inflammatory,"Oily fish (salmon, trout) 2-3x/week; olive or mustard oil; turmeric + black pepper; berries; leafy greens; walnuts, flax",,"Gut: inflammation, leaky gut",All,2
+R20,Must,Hydration,Drink 2.5-3 L water per day,,"Blood: uric acid, urine SG 1.027",All,1
+R21,Must,Exercise,Strength training 2-3x/week,Physio-guided routine if knees/back hurt,GLP-1 muscle loss; knees/back,All,1
+R22,Do,Exercise,"Cardio (brisk walk, cycling, walking golf) most days",,"Blood: HDL 39, HbA1c; Gut: low endurance",All,2
+R23,Do,Supplement,Vitamin D3 daily - dose per doctor,,Blood: Vit D 23.9,All,2
+R24,Do,Doctor,Tell doctor about GLP-1 when reviewing thyroid,"GLP-1 slows stomach emptying, may change levothyroxine absorption",Blood: thyroid,All,2
+R25,Do,Doctor,"Report persistent diarrhoea or GI symptoms (C. difficile, Blastocystis detected by DNA)",,Gut: pathogens,All,3
+R26,Do,Doctor,"Report urinary burning, urgency or frequency (pus cells 6-7)",,Blood: urine,All,3
+R27,Do,Sugar,"Have a planned swap for sugar cravings: fruit + nuts, or 1-2 squares 85% dark chocolate",Cravings usually drop after 2-3 weeks,No-sugar goal,All,3
+R28,Do,Eating window,"Eat 2 meals + 1 snack, not 6 small meals",Fits GLP-1 low appetite,GLP-1,All,2
+R29,Do,Microplastics,Don't heat food in plastic; prefer glass/steel containers,,Gut: microplastic indicator,All,3

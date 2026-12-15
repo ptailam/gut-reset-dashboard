@@ -1,0 +1,25 @@
+field,value,type
+Name,Arjun Rao (fictional),Person
+Age / Sex,51 / Male,Person
+Height,5 ft 9 in (175 cm),Person
+Starting weight,214 lb on 15 Nov 2026,Person
+Gut test,"Sample gut microbiome panel (shotgun metagenomics), ID DEMO-0001",Source
+Gut sample date,2026-09-25 (report 2026-10-02),Source
+Blood test,"Full panel, Riverside Diagnostics, Chicago (fictional lab), ID DEMO-LAB-01",Source
+Blood sample date,2026-09-22,Source
+Thyroid dosing history,Irregular during September travel; regular since early October,Medication
+Wake time,Varies 8:00 AM to noon,Routine
+Drinks,No coffee,Routine
+Goal,"Cut refined sugar, desserts, sweets completely (biggest craving)",Goal
+Goal,"Nutritionist: low-inflammatory eating, smaller portions, more fibre and good protein, fewer refined carbs",Goal
+Goal,"Reduce inflammation (back and knee issues), lose weight, reset gut microbiome",Goal
+Plan structure,"Phase 1 Restore (weeks 1-2), Phase 2 Rebuild (weeks 3-10), Phase 3 Maintain (weeks 11-12+)",Plan
+Height (cm),175,You
+Starting weight (lb),214,Profile
+Starting weight (kg),97.0704,Formula
+BMI,31.6965,Formula
+"Ideal body weight (kg, Devine)",70.4646,Formula
+Adjusted body weight (kg),81.1069,"Formula: protein is usually sized to this, not total weight, at higher body weights"
+Protein g/kg (adjusted weight),1.2,Assumption: common target on a GLP-1 to protect muscle. Change if your nutritionist sets one.
+Daily protein target (g),95,Formula
+Goal weight (lb),190,Fictional

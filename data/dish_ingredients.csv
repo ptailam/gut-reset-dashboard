@@ -1,0 +1,293 @@
+Dish_ID,Phase,Food (exact Food_Rules name)
+P1-01,1,Oats
+P1-01,1,Mung bean
+P1-01,1,Carrot
+P1-01,1,Sweet corn
+P1-01,1,Onion
+P1-01,1,Tomato
+P1-02,1,Rice
+P1-02,1,Mung bean
+P1-02,1,Carrot
+P1-02,1,Green peas
+P1-02,1,Sweet corn
+P1-02,1,Peanuts (ground nuts)
+P1-03,1,Durum wheat
+P1-03,1,Onion
+P1-03,1,Tomato
+P1-03,1,Green chillies
+P1-03,1,Green peas
+P1-03,1,Potato
+P1-04,1,Pearl millet (bajra)
+P1-04,1,Quinoa
+P1-04,1,Ridge gourd
+P1-04,1,Carrot
+P1-04,1,Fenugreek leaves
+P1-04,1,Onion
+P1-04,1,Coconut (fresh)
+P1-05,1,Rice
+P1-05,1,Fenugreek leaves
+P1-05,1,Sweet corn
+P1-05,1,Peanuts (ground nuts)
+P1-06,1,Green grapes
+P1-07,1,Mango
+P1-08,1,Pomegranate
+P1-09,1,Quinoa
+P1-09,1,Carrot
+P1-09,1,French beans
+P1-09,1,Sweet corn
+P1-09,1,Cabbage
+P1-09,1,Cowpea
+P1-09,1,Amaranth
+P1-09,1,Lentils
+P1-09,1,Cucumber
+P1-09,1,Tomato
+P1-09,1,Lemon
+P1-09,1,Kimchi
+P1-10,1,Kodo millet
+P1-10,1,Cumin
+P1-10,1,Gooseberry (amla)
+P1-10,1,Lentils
+P1-10,1,Carrot
+P1-10,1,French beans
+P1-10,1,Capsicum
+P1-10,1,Cabbage
+P1-10,1,Garlic
+P1-10,1,Onion
+P1-10,1,Yogurt / curd
+P1-11,1,Brown rice
+P1-11,1,Cauliflower
+P1-11,1,Green peas
+P1-11,1,Avocado
+P1-11,1,Capsicum
+P1-11,1,Onion
+P1-11,1,Cucumber
+P1-11,1,Olive oil
+P1-11,1,Garlic
+P1-11,1,Yogurt / curd
+P1-12,1,Gongura (sorrel leaves)
+P1-12,1,Chicken
+P1-12,1,Rice
+P1-12,1,Mushrooms
+P1-12,1,Sweet corn
+P1-12,1,Yogurt / curd
+P1-13,1,Red rice
+P1-13,1,Egg
+P1-13,1,Bitter gourd
+P1-13,1,Chickpeas
+P1-14,1,Chia seeds
+P1-14,1,Blueberry
+P1-14,1,Pomegranate
+P1-14,1,Walnut
+P1-15,1,Sweet potato
+P1-15,1,Yogurt / curd
+P1-16,1,Wheat
+P1-16,1,Carrot
+P1-16,1,Tofu
+P1-16,1,Cilantro
+P1-16,1,Peanuts (ground nuts)
+P1-17,1,Little millet
+P1-17,1,Yogurt / curd
+P1-17,1,Egg
+P1-18,1,Kidney beans (rajma)
+P1-18,1,Rice
+P1-18,1,Prawns
+P1-19,1,Wheat
+P1-19,1,Salmon
+P1-20,1,Sorghum (jowar)
+P1-20,1,Mung bean
+P1-21,1,Pearl millet (bajra)
+P1-21,1,Ivy gourd (tindora)
+P1-21,1,Yogurt / curd
+P2-01,2,Rice
+P2-01,2,Chicken
+P2-01,2,Egg
+P2-01,2,Onion
+P2-01,2,Carrot
+P2-02,2,Oats
+P2-02,2,Chickpeas
+P2-02,2,Tomato
+P2-02,2,Onion
+P2-02,2,Garlic
+P2-02,2,Fenugreek leaves
+P2-03,2,Sorghum (jowar)
+P2-03,2,Peanuts (ground nuts)
+P2-03,2,Cauliflower
+P2-03,2,Potato
+P2-03,2,Onion
+P2-03,2,Tomato
+P2-04,2,Wheat
+P2-04,2,Peanuts (ground nuts)
+P2-04,2,Cauliflower
+P2-04,2,Onion
+P2-04,2,Tomato
+P2-04,2,Green peas
+P2-04,2,Carrot
+P2-05,2,Durum wheat
+P2-05,2,Green peas
+P2-05,2,Fenugreek leaves
+P2-05,2,Carrot
+P2-06,2,Banana
+P2-07,2,Blackberry
+P2-08,2,Blackcurrant
+P2-09,2,Little millet
+P2-09,2,Yogurt / curd
+P2-09,2,Prawns
+P2-09,2,Carrot
+P2-09,2,Cucumber
+P2-09,2,Tomato
+P2-09,2,Lemon
+P2-09,2,Kimchi
+P2-10,2,Kidney beans (rajma)
+P2-10,2,Rice
+P2-10,2,Salmon
+P2-10,2,Carrot
+P2-10,2,French beans
+P2-10,2,Capsicum
+P2-10,2,Cabbage
+P2-10,2,Garlic
+P2-10,2,Onion
+P2-10,2,Yogurt / curd
+P2-11,2,Wheat
+P2-11,2,Mung bean
+P2-11,2,Avocado
+P2-11,2,Capsicum
+P2-11,2,Onion
+P2-11,2,Cucumber
+P2-11,2,Olive oil
+P2-11,2,Garlic
+P2-11,2,Yogurt / curd
+P2-12,2,Sorghum (jowar)
+P2-12,2,Ivy gourd (tindora)
+P2-12,2,Yogurt / curd
+P2-12,2,Mushrooms
+P2-12,2,Sweet corn
+P2-13,2,Pearl millet (bajra)
+P2-13,2,Egg
+P2-13,2,Onion
+P2-13,2,Bitter gourd
+P2-13,2,Chickpeas
+P2-14,2,Rice
+P2-14,2,Coconut (fresh)
+P2-15,2,Sorghum (jowar)
+P2-15,2,Carrot
+P2-15,2,Onion
+P2-15,2,Peanuts (ground nuts)
+P2-16,2,"Bakery items (bread, biscuits, cakes)"
+P2-16,2,Wheat
+P2-16,2,Egg
+P2-17,2,Quinoa
+P2-17,2,Carrot
+P2-17,2,French beans
+P2-17,2,Sweet corn
+P2-17,2,Cabbage
+P2-17,2,Cowpea
+P2-17,2,Amaranth
+P2-17,2,Lentils
+P2-18,2,Kodo millet
+P2-18,2,Cumin
+P2-18,2,Gooseberry (amla)
+P2-18,2,Lentils
+P2-19,2,Brown rice
+P2-19,2,Cauliflower
+P2-19,2,Green peas
+P2-20,2,Gongura (sorrel leaves)
+P2-20,2,Chicken
+P2-20,2,Rice
+P2-21,2,Red rice
+P2-21,2,Egg
+P3-01,3,Pearl millet (bajra)
+P3-01,3,Peanuts (ground nuts)
+P3-01,3,Cauliflower
+P3-01,3,Potato
+P3-01,3,Onion
+P3-01,3,Tomato
+P3-02,3,Kodo millet
+P3-02,3,Onion
+P3-02,3,Egg
+P3-02,3,Chicken
+P3-03,3,Mung bean
+P3-03,3,Tomato
+P3-03,3,Potato
+P3-03,3,Green peas
+P3-04,3,Pearl millet (bajra)
+P3-04,3,Onion
+P3-04,3,Drumstick
+P3-04,3,Tomato
+P3-04,3,Lentils
+P3-05,3,Finger millet (ragi)
+P3-05,3,Egg
+P3-05,3,Cucumber
+P3-06,3,Elderberry
+P3-07,3,Mulberry
+P3-08,3,Papaya
+P3-09,3,Barnyard millet
+P3-09,3,Lentils
+P3-09,3,Carrot
+P3-09,3,Cucumber
+P3-09,3,Tomato
+P3-09,3,Lemon
+P3-09,3,Garlic
+P3-09,3,Yogurt / curd
+P3-10,3,Finger millet (ragi)
+P3-10,3,Cauliflower
+P3-10,3,Green peas
+P3-10,3,Carrot
+P3-10,3,French beans
+P3-10,3,Capsicum
+P3-10,3,Cabbage
+P3-10,3,Garlic
+P3-10,3,Kimchi
+P3-11,3,Quinoa
+P3-11,3,Carrot
+P3-11,3,French beans
+P3-11,3,Sweet corn
+P3-11,3,Cabbage
+P3-11,3,Prawns
+P3-11,3,Bitter gourd
+P3-11,3,Chickpeas
+P3-11,3,Onion
+P3-11,3,Yogurt / curd
+P3-12,3,Brown rice
+P3-12,3,Cowpea
+P3-12,3,Amaranth
+P3-12,3,Lentils
+P3-12,3,Chickpeas
+P3-12,3,Tomato
+P3-12,3,Cucumber
+P3-12,3,Yogurt / curd
+P3-13,3,Kodo millet
+P3-13,3,Cumin
+P3-13,3,Egg
+P3-13,3,Avocado
+P3-13,3,Capsicum
+P3-13,3,Onion
+P3-13,3,Cucumber
+P3-13,3,Olive oil
+P3-14,3,Chickpeas
+P3-14,3,Coconut (fresh)
+P3-14,3,Mustard seeds
+P3-15,3,Apple
+P3-15,3,Papaya
+P3-15,3,Walnut
+P3-15,3,Sesame seeds
+P3-16,3,Chia seeds
+P3-16,3,Blueberry
+P3-16,3,Pomegranate
+P3-16,3,Walnut
+P3-17,3,Wheat
+P3-17,3,Egg
+P3-17,3,Onion
+P3-17,3,Tomato
+P3-18,3,Sorghum (jowar)
+P3-18,3,Tofu
+P3-18,3,Capsicum
+P3-18,3,Onion
+P3-19,3,Pearl millet (bajra)
+P3-19,3,Egg
+P3-19,3,Onion
+P3-19,3,Tomato
+P3-20,3,Gongura (sorrel leaves)
+P3-20,3,Chicken
+P3-20,3,Rice
+P3-21,3,Red rice
+P3-21,3,Mung bean

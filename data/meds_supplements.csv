@@ -1,0 +1,9 @@
+Item,Type,Dose,When,With food?,Keep apart from,Min gap from Synthroid (h),Status,Source,Notes
+Synthroid (levothyroxine),Prescription,75 mcg,On waking (W + 0 h),"Empty stomach, plain water only","Food/milk/tea 60 min. Soy, high-fibre foods, calcium, iron, multivitamin, magnesium, antacids 4 h",4,Confirmed,Rules R01-R04,Every day incl. travel; same brand. Retest TSH late Dec / early Jan.
+Wegovy (semaglutide),Prescription (GLP-1),1.7 mg,"Once a week, injection, Sunday morning",With or without food,"None for food. Injection, so no pill-timing clash with Synthroid, but slower stomach emptying can still affect how Synthroid absorbs",,Confirmed,Profile,"Weekly reminder. Low appetite: 2 meals + 1 snack, protein first (R09, R28). Extra water helps with nausea/constipation. Tell doctor at thyroid review (R24)."
+Vitamin D3,Supplement,"2,000 IU",With Meal 2,With food (has fat),4 h from Synthroid,4,Confirmed,Rule R23; Vit D 23.9,Target 40-60 ng/mL; recheck ~3 months after starting.
+Multi-strain probiotic,Supplement,Per label,"With Meal 1, from Phase 2",With food,,,Optional,Rule R17,Gut report: 18 strains absent.
+Omega-3 fish oil,Supplement,1 g,With Meal 2,With food,,,Confirmed,Fictional,
+Magnesium glycinate,Supplement,200 mg,Bedtime,Either,4 h from levothyroxine,4,Confirmed,Fictional,Bedtime keeps it well away from the morning pill
+Vitamin B12,Supplement,500 mcg,With Meal 1,With food,,,Confirmed,Fictional,B12 low-normal (312)
+Psyllium husk,Supplement,1 tsp in water,"With Meal 1, from Phase 2",With water,4 h from levothyroxine,4,Confirmed,Fictional,Start small (fibre ramp on GLP-1)

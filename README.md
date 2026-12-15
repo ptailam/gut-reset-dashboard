@@ -1,0 +1,35 @@
+# Gut Reset Dashboard
+
+A Streamlit dashboard that tracks a 12-week gut reset plan: labs, gut scores,
+food rules, meals and daily habits.
+
+All data describes **Arjun Rao, a fictional person**. See [data/README.md](data/README.md)
+for what each CSV file holds.
+
+## Set up (once)
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+## Run
+
+```bash
+.venv/bin/python -m streamlit run app.py
+```
+
+The app opens at http://localhost:8501. Press Ctrl+C in the terminal to stop it.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `app.py` | The page the user sees |
+| `data_loader.py` | Loads the CSV files and works out the phase, week and food codes |
+| `data/` | The sample data |
+| `PROMPTS.md` | Log of the prompts used to build the app |
+
+## Status
+
+Only the Overview page has content so far. The other pages say "Coming soon".

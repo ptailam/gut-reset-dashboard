@@ -1,0 +1,15 @@
+Habit,Target,Unit,Frequency,How the app checks it,Source
+Synthroid on waking,Yes,,Daily,Check-off,"R01, R02"
+Water,2.5,litres,Daily,Log litres (aim 2.5-3),R20
+Protein per day,95,grams,Daily,Log grams; ~35 g per meal + 25-35 g snack,R09; Profile body metrics
+Protein eaten first,Yes,,Each meal,Check-off,R09
+"Plate rule (½ veg, ¼ protein, small carb)",Yes,,Each meal,Check-off,R13
+Zero refined sugar,Yes,,Daily,Check-off,R05
+No NEVER foods eaten,Yes,,Daily,Check-off,Food_Rules
+Fermented food (curd / skyr / kefir),1,serving,Every other day,Check-off,R17
+"Phase 1 daily foods (bitter gourd, cabbage, cucumber, muskmelon, peanuts, corn)",3,items,Daily in P1,Count items,Food chart
+Distinct plants eaten,25,per week,Weekly,Planner counts unique plants,"Shannon diversity strength; suggested target, not in report"
+Strength training,2,sessions,Weekly (aim 2-3),Check-off,R21
+Cardio,30,minutes,Most days,Log minutes,R22
+Weigh-in,1,per week,"Same day, on waking",Log lb,Trend tracking
+Blood pressure reading,1,per week,Weekly,Log systolic/diastolic,Retest_Plan

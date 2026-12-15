@@ -1,0 +1,65 @@
+Panel,Test,Value (22 Sep 2026),Unit,Ref_Low,Ref_High,Status,Target,Interpretation,Action,Gut_Link,Target (number),Better if
+Thyroid,TSH,9.4,µIU/mL,0.5,8.9,HIGH,0.5-4.5,Under-replaced on Synthroid 75 mcg; doses were irregular during travel,Retest TSH + free T4 6-8 wks after regular dosing (late Dec / early Jan). Dose change only via doctor,Low endurance / fatigue scores,4.5,lower
+Thyroid,Total T4,6.9,µg/dL,4.8,12.7,Normal,Mid-range,Low end of normal,Add free T4 + anti-TPO to retest,,,
+Thyroid,Total T3,92.1,ng/dL,40,181,Normal,,,,,,
+Glucose,HbA1c,5.5,%,,5.6,Borderline,< 5.4,Just under the 5.6-5.7 borderline zone,"No refined sugar, fibre + protein first, exercise; retest at end of plan",T2D pattern similarity 21%; low carb fermentation,5.4,lower
+Glucose,Fasting glucose,91,mg/dL,70,110,Normal,70-90,Excellent,,,90,lower
+Glucose,Mean plasma glucose (est.),111,mg/dL,68,128,Normal,,Derived from HbA1c,,,,
+Lipids,Total cholesterol,171,mg/dL,,200,Normal,,,,,,
+Lipids,HDL,39,mg/dL,40,,Low,>= 50 (ideal 60),Low 'good' cholesterol,"Cardio + strength training; olive/mustard oil, nuts, fish",Low endurance scores,50,higher
+Lipids,LDL (calc.),97,mg/dL,,100,Normal,,Optimal,,,,
+Lipids,VLDL,22,mg/dL,,40,Normal,,,,,,
+Lipids,Triglycerides,110,mg/dL,,150,Normal,,,,,,
+Lipids,Total chol / HDL,4.4,ratio,3.3,4.4,Normal,,,,,,
+Lipids,LDL / HDL,2.5,ratio,0.5,3,Normal,,,,,,
+Kidney,Uric acid,7.3,mg/dL,3.6,8.2,High-normal,< 6.8,Above crystal-saturation level (6.8),"Limit shellfish/sardine/mackerel to 1x/wk, no red meat/beer, no sugary drinks, 2.5-3 L water",High protein metabolism,6.8,lower
+Kidney,Urea,29,mg/dL,16.8,43.2,Normal,,,,,,
+Kidney,Creatinine,0.95,mg/dL,0.8,1.3,Normal,,,,,,
+Kidney,BUN,13.6,mg/dL,7,20,Normal,,,,,,
+Kidney,BUN/Creatinine,14.3,ratio,7,22.3,Normal,,,,,,
+Minerals,Calcium,8.86,mg/dL,8.82,10.62,Low-normal,,Just above lower limit,"Pair with Vit D; dairy/curd, sesame, greens",Low mineral bioavailability,,
+Electrolytes,Sodium,141,mmol/L,132,155,Normal,,,,,,
+Electrolytes,Potassium,4.3,mmol/L,3.5,5.5,Normal,,,,,,
+Electrolytes,Chloride,101,mmol/L,95,115,Normal,,,,,,
+Vitamins,25-OH Vitamin D,23.9,ng/mL,30,100,Insufficient,40-60,Below 30,Daily D3 supplement - dose per doctor,Low mineral bioavailability,40,higher
+Vitamins,Vitamin B12,312,pg/mL,211,911,Normal (low half),> 400,,"Fish, eggs, dairy; check MMA/homocysteine if symptoms",Low gut B12 production,400,higher
+Liver,ALT (SGPT),26,U/L,0,45,Normal,,,,Eases NAFLD flag (not fully ruled out),,
+Liver,AST (SGOT),22,U/L,,35,Normal,,,,,,
+Liver,Alkaline phosphatase,94,U/L,30,120,Normal,,,,,,
+Liver,GGT,31,U/L,11,61,Normal,,,,,,
+Liver,Total bilirubin,0.8,mg/dL,0.1,1.2,Normal,,,,,,
+Liver,Direct bilirubin,0.2,mg/dL,,0.3,Normal,,,,,,
+Liver,Indirect bilirubin,0.6,mg/dL,0.2,0.8,Normal,,,,,,
+Liver,Total protein,7.2,g/dL,6.6,8.3,Normal,,,,,,
+Liver,Albumin,4.3,g/dL,3.5,5.3,Normal,,,,,,
+Liver,Globulin,2.9,g/dL,2.5,3.5,Normal,,,,,,
+Liver,A/G ratio,1.5,ratio,1,2.1,Normal,,,,,,
+Blood count,Haemoglobin,14.8,g/dL,13.5,17.5,Normal,,,,,,
+Blood count,RBC,4.9,million/µL,4,5.2,Normal,,,,,,
+Blood count,WBC,6300,cells/µL,4000,11000,Normal,,,,,,
+Blood count,Platelets,182000,/µL,150000,450000,Low-normal,,Reported as 1.82 lakh,,,,
+Blood count,Hematocrit,44,%,40,52,Normal,,,,,,
+Blood count,MCV,88.2,fL,70,100,Normal,,,,,,
+Blood count,MCH,27.4,pg,27,32,Low-normal,,Possible early low iron,Test ferritin,Low mineral bioavailability,,
+Blood count,MCHC,32.3,g/dL,32,36,Low-normal,,Possible early low iron,Test ferritin,Low mineral bioavailability,,
+Blood count,RDW-CV,13.2,%,11.6,14,Normal (upper),,,,,,
+Blood count,Neutrophils,61,%,40,75,Normal,,,,,,
+Blood count,Lymphocytes,29,%,20,40,Normal,,,,,,
+Blood count,Eosinophils,3,%,0,6,Normal,,,,,,
+Blood count,Monocytes,6,%,2,10,Normal,,,,,,
+Blood count,Basophils,0,%,0,1,Normal,,,,,,
+Inflammation,ESR,11,mm/hr,0,15,Normal,,No body-wide inflammation signal (crude test),Add hs-CRP,Gut inflammation moderate-risk flag,,
+Urine,Pus cells,6-7,/HPF,0,5,Slightly high,,Often contamination/concentrated sample; nitrite negative,Repeat clean-catch urine; sooner if burning/frequency,,,
+Urine,Protein,Trace,,,,Trace,Nil,Likely concentration (SG 1.027),Hydrate; repeat urine,,,
+Urine,Specific gravity,1.027,,1.003,1.03,High-normal,,Concentrated urine - under-hydrated,2.5-3 L water/day,,1.02,lower
+Urine,Appearance,Slightly hazy,,,,Slightly abnormal,Clear,,Repeat urine,,,
+Urine,Glucose / ketones / blood / nitrite / bilirubin,Negative,,,,Normal,,,,,,
+Thyroid,Free T4,,ng/dL,,,Not tested,,,Add to late-Dec retest,,,
+Thyroid,Anti-TPO antibodies,,IU/mL,,,Not tested,,Checks for Hashimoto's,Add to late-Dec retest,,,
+Minerals,Ferritin,,ng/mL,,,Not tested,,Low-normal MCH/MCHC,Add to late-Dec retest,Low mineral bioavailability,,
+Minerals,Magnesium,,mg/dL,,,Not tested,,,Add to late-Dec retest,,,
+Inflammation,hs-CRP,,mg/L,,,Not tested,< 1,Main inflammation tracker,"Baseline late Dec, then end of plan",Gut inflammation moderate risk,1,lower
+Glucose,Fasting insulin,,µIU/mL,,,Not tested,,Insulin resistance check,Add to late-Dec retest,,,
+Body,Body weight,,lb,,,Baseline 214 (15 Nov),,BMI ~32 at start,Weekly weigh-in; goal weight TO CONFIRM,,,
+Body,BP systolic,,mmHg,,,Not recorded,< 120,,Weekly at home,Hypertension top gut flag,120,lower
+Body,BP diastolic,,mmHg,,,Not recorded,< 80,,Weekly at home,Hypertension top gut flag,80,lower
