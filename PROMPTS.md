@@ -190,3 +190,38 @@ Use food_rules.csv, freq_codes.csv and synonyms.csv.
    for the selected phase (plotly, using the food-code colours).
 9. Add Prompt 4 to PROMPTS.md with a 2-3 line summary.
 ```
+
+## Prompt 5
+
+**Summary:** Built the Meals page (`meals_page.py`). Every dish is checked live against the final food
+codes for its own phase (Conflict / Weekly-cap item / OK), with filters, count cards, a colour-coded
+table, a dish picker that shows each ingredient as a coloured code chip with the reason and
+adaptation, and a stacked chart of High / Medium / Low protein dishes per slot.
+
+**Prompt:**
+
+```text
+Prompt 5: build the Meals page.
+
+Use report_meals.csv, dish_ingredients.csv, food_rules.csv and
+freq_codes.csv.
+
+1. Live rule check: for each dish, look up every ingredient in
+   dish_ingredients.csv against food_rules.csv, using the FINAL code
+   for the dish's own phase. A dish is "Conflict" if any ingredient is
+   NEVER, "Weekly-cap item" if any is WEEKLY, otherwise "OK". Keep the
+   list of ingredients that caused it. Colour: Conflict red,
+   Weekly-cap orange, OK green.
+2. Filters: Phase (default = current phase), Your slot, Protein level,
+   Rule check result.
+3. Top cards: number of dishes shown, and how many are OK / Weekly-cap /
+   Conflict.
+4. A colour-coded table: Your slot, Dish, Protein (est.), Rule check,
+   Your adaptation, Notes.
+5. Under the table, let me pick a dish and see its details: each
+   ingredient as a coloured chip with its food code, the reason for the
+   rule check, and the suggested adaptation.
+6. A chart showing how many dishes are High / Medium / Low protein per
+   slot, to make the point that most dishes need a protein boost.
+7. Add Prompt 5 to PROMPTS.md with a 2-3 line summary.
+```
