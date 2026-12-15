@@ -75,6 +75,17 @@ def get_program_status(settings, today=None):
     return {"start_date": start_date, "week": week, "phase": phase}
 
 
+def get_code_caps(freq_codes):
+    """Return {"NEVER": 0, "WEEKLY": 1, ... "FREE": None}: the weekly cap for each code.
+
+    freq_codes.csv stores 99 for FREE, but it really means "no cap", so FREE gives None.
+    """
+    caps = {}
+    for code, cap in zip(freq_codes["Code"], freq_codes["Max servings / week"]):
+        caps[code] = None if code == "FREE" else int(cap)
+    return caps
+
+
 def get_food_rule(food_rules, freq_codes, food, phase):
     """Return a food's FINAL code and weekly cap for a phase (1, 2 or 3).
 
@@ -90,9 +101,4 @@ def get_food_rule(food_rules, freq_codes, food, phase):
 
     code = matches.iloc[0][f"FINAL P{phase}"]
 
-    # freq_codes.csv stores 99 for FREE, but it really means "no cap".
-    if code == "FREE":
-        return {"code": code, "weekly_cap": None}
-
-    cap = freq_codes.loc[freq_codes["Code"] == code, "Max servings / week"].iloc[0]
-    return {"code": code, "weekly_cap": int(cap)}
+    return {"code": code, "weekly_cap": get_code_caps(freq_codes)[code]}

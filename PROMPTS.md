@@ -152,3 +152,41 @@ Use gut_scores.csv and gut_microbes.csv. Some Score values are text
    probiotic statuses (how many Absent, Low optimal, Optimal).
 7. Add Prompt 3 to PROMPTS.md with a 2-3 line summary.
 ```
+
+## Prompt 4
+
+**Summary:** Built the Food Rules page (`food_rules_page.py`): a phase selector that starts on the
+current phase, count cards with each code's meaning and weekly cap, "Eat daily" and "Avoid" lists,
+filters (including search by everyday names from `synonyms.csv`), a colour-coded table with a
+"Changed from the report" view, and a stacked bar chart of codes per category. Food-code colours
+were added to `status_colors.py`.
+
+**Prompt:**
+
+```text
+Prompt 4: build the Food Rules page.
+
+Use food_rules.csv, freq_codes.csv and synonyms.csv.
+
+1. Add food-code colours to status_colors.py and reuse them:
+   NEVER red, WEEKLY orange, E3D yellow, EOD light green,
+   DAILY dark green, FREE grey.
+2. A phase selector (Phase 1 / 2 / 3), defaulting to the current phase.
+   Everything below uses the "FINAL" column for the selected phase.
+3. Small coloured cards counting foods per code for that phase, with
+   the meaning and weekly cap from freq_codes.csv.
+4. Two side-by-side lists: "Eat daily" (DAILY foods) and "Avoid"
+   (NEVER foods) for that phase.
+5. Filters: Category (multi-select), Code (multi-select), Flags
+   (multi-select, e.g. THYROID_SPACING, HIGH_PURINE), and a search box.
+   The search should also use synonyms.csv, so typing "dal" finds
+   Lentils and "curd" finds Yogurt / curd.
+6. A colour-coded table: Food, Category, code for the phase, max per
+   week, what the gut report said for that phase, Override reason,
+   Personal note, Flags.
+7. A "Changed from the report" toggle that shows only foods with an
+   Override reason, with the report's wording next to the final code.
+8. A stacked bar chart: number of foods per Category, split by code,
+   for the selected phase (plotly, using the food-code colours).
+9. Add Prompt 4 to PROMPTS.md with a 2-3 line summary.
+```

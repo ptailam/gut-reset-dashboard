@@ -37,9 +37,19 @@ def is_flagged(status):
     return color_group(status) in FLAGGED_GROUPS
 
 
+def hex_of(name):
+    """The hex colour for a colour group ("red") or a food code ("EOD")."""
+    if name in GROUPS:
+        return GROUPS[name]["hex"]
+    return FOOD_CODES[name]["hex"]
+
+
 def tint(group, strength=0.22):
-    """A see-through version of a group's colour, so text stays readable on top."""
-    hex_color = GROUPS[group]["hex"].lstrip("#")
+    """A see-through version of a colour, so text stays readable on top.
+
+    `group` can be a colour group ("red") or a food code ("EOD").
+    """
+    hex_color = hex_of(group).lstrip("#")
     red, green, blue = (int(hex_color[i : i + 2], 16) for i in (0, 2, 4))
     return f"rgba({red}, {green}, {blue}, {strength})"
 
@@ -73,3 +83,16 @@ def microbe_group(status):
     if status.startswith("Above average"):
         return "red"
     return "grey"
+
+
+# --- Food-code colours (they reuse red, orange, yellow and grey from above) ---
+
+# In the order they are shown: strictest first.
+FOOD_CODES = {
+    "NEVER": {"hex": GROUPS["red"]["hex"]},
+    "WEEKLY": {"hex": GROUPS["orange"]["hex"]},
+    "E3D": {"hex": GROUPS["yellow"]["hex"]},
+    "EOD": {"hex": "#8fd16a"},  # light green
+    "DAILY": {"hex": "#0b7a2e"},  # dark green
+    "FREE": {"hex": GROUPS["grey"]["hex"]},
+}
