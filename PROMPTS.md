@@ -263,3 +263,49 @@ works if column names change slightly.
 7. A small table of days that have notes.
 8. Add Prompt 6 to PROMPTS.md with a 2-3 line summary.
 ```
+
+## Prompt 7 (iteration)
+
+**Summary:** Added plain-English context for reviewers. All wording lives in the new `page_text.py`.
+The Overview page gets an "About this app" section (problem, what the app does, a fictional-data
+warning, how the data flows, a guide to each page). Every other page gets a short "what / how to read /
+why it matters" box, and every page gets a footer. No calculations or charts were changed.
+
+**Why:** Added after reviewing the app from a first-time viewer's point of view: with nobody there to
+explain it, the colours, codes and purpose of each page were not obvious.
+
+**Prompt:**
+
+```text
+Prompt 7 (iteration): add context for reviewers on every page.
+
+Reviewers and instructors will look at this app without me there to
+explain it. Add clear descriptions, written in plain English for a
+non-technical reader.
+
+1. Put all descriptive text in one new file, page_text.py (one entry per
+   page), so I can edit wording later without touching page logic.
+2. On the Overview page, add an "About this app" section at the top:
+   - The problem: someone following a 12-week gut-reset plan has to
+     combine a gut microbiome report, blood work, medication timing and
+     a nutritionist's advice, and track whether they're sticking to it.
+   - What the app does: turns those reports into one dashboard with food
+     rules by phase, meal checks and progress tracking.
+   - A clear note that Arjun Rao is a fictional person and all data is
+     made up for this course project.
+   - How the data flows: gut report + blood work -> food rules (with
+     blood-work overrides) -> meal checks -> daily tracking.
+   - A one-line guide to each page in the sidebar.
+3. At the top of every other page (Labs, Gut, Food Rules, Meals,
+   Tracking), add a short info box with three parts:
+   - What this page shows
+   - How to read it (what the colours, bands, dashed lines and codes mean)
+   - Why it matters for Arjun's plan
+   Keep each box to 4-6 lines. Use st.info or an expander that is open
+   by default.
+4. Add a small footer on every page: "Fictional data for a course
+   project. Not medical advice."
+5. Don't change any calculations or charts.
+6. Add Prompt 7 to PROMPTS.md, noting it was added after reviewing the
+   app from a first-time viewer's point of view.
+```

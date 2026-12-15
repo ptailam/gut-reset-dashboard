@@ -33,6 +33,7 @@ The app opens at http://localhost:8501. Press Ctrl+C in the terminal to stop it.
 | `tracking_page.py` | The Tracking page |
 | `charts.py`, `helpers.py` | Chart and table code shared by the Labs and Gut pages |
 | `status_colors.py` | The status colour scheme used across the app |
+| `page_text.py` | All the descriptive wording for reviewers (edit text here) |
 | `data_loader.py` | Loads the CSV files and works out the phase, week and food codes |
 | `data/` | The sample data |
 | `PROMPTS.md` | Log of the prompts used to build the app |
