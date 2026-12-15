@@ -3,9 +3,10 @@
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-from plotly.subplots import make_subplots
 
+from charts import strip_chart
 from data_loader import LAB_LOG_TEST_COLUMN, get_profile_value
+from helpers import range_text, style_rows, to_number, to_text
 from status_colors import GROUPS, color_group, is_flagged, tint
 
 # The markers shown in the "Key markers" chart, in this order.
@@ -13,32 +14,6 @@ KEY_MARKERS = ["TSH", "HbA1c", "Uric acid", "HDL", "25-OH Vitamin D", "Vitamin B
 
 
 # --- Small helpers ---
-
-def to_number(value):
-    """Turn a value into a number. Text such as "6-7" or "Trace" gives None."""
-    number = pd.to_numeric(value, errors="coerce")  # "coerce" means: no error, just NaN
-    return None if pd.isna(number) else float(number)
-
-
-def to_text(value):
-    """Turn a value into text, showing a dash for empty cells."""
-    if pd.isna(value) or str(value).strip() == "":
-        return "–"
-    return str(value)
-
-
-def range_text(low, high):
-    """Describe a lab range. Either end may be missing."""
-    low_known = to_text(low) != "–"
-    high_known = to_text(high) != "–"
-    if low_known and high_known:
-        return f"{low:g} to {high:g}"
-    if low_known:
-        return f"≥ {low:g}"
-    if high_known:
-        return f"≤ {high:g}"
-    return "–"
-
 
 def value_column(blood):
     """The value column has the test date in its name: "Value (22 Sep 2026)"."""
@@ -151,13 +126,8 @@ def show_results_table(blood):
         }
     )
 
-    def color_row(row):
-        """Give every cell in a row the tint of its status colour."""
-        group = color_group(blood.loc[row.name, "Status"])
-        return [f"background-color: {tint(group, 0.16)}"] * len(row)
-
     st.dataframe(
-        table.style.apply(color_row, axis=1),
+        style_rows(table, [color_group(s) for s in rows["Status"]]),
         hide_index=True,
         width="stretch",
         column_config={
@@ -171,78 +141,45 @@ def show_results_table(blood):
 
 def marker_chart(blood):
     """One horizontal strip per key marker: lab range, personal target and value."""
-    rows = []
+    values = value_column(blood)
+    items = []
     for marker in KEY_MARKERS:
         match = blood[blood["Test"] == marker]
         # Skip a marker that is missing or has no numeric value to plot.
-        if not match.empty and to_number(match.iloc[0][value_column(blood)]) is not None:
-            rows.append(match.iloc[0])
-
-    if not rows:
-        st.info("No numeric values to chart.")
-        return
-
-    titles = []
-    for row in rows:
+        if match.empty or to_number(match.iloc[0][values]) is None:
+            continue
+        row = match.iloc[0]
         style = GROUPS[color_group(row["Status"])]
+        value = to_number(row[values])
+        target = to_number(row["Target (number)"])
+
         title = (
-            f"<b>{row['Test']}</b>: {row[value_column(blood)]} {row['Unit']}  {style['dot']} {row['Status']}"
+            f"<b>{row['Test']}</b>: {row[values]} {row['Unit']}  {style['dot']} {row['Status']}"
             f"  |  lab {range_text(row['Ref_Low'], row['Ref_High'])}"
         )
-        target = to_number(row["Target (number)"])
         if target is None:
             title += "  |  no personal target"
         else:
             sign = "≤" if row["Better if"] == "lower" else "≥"
             title += f"  |  target {sign} {target:g}"
-        titles.append(title)
 
-    # Each marker has its own units, so each gets its own x-axis.
-    figure = make_subplots(rows=len(rows), cols=1, subplot_titles=titles, vertical_spacing=0.55 / len(rows))
-
-    for number, row in enumerate(rows, start=1):
-        value = to_number(row[value_column(blood)])
-        low = to_number(row["Ref_Low"])
-        high = to_number(row["Ref_High"])
-        target = to_number(row["Target (number)"])
-
-        # Choose where the axis starts and ends, with some space on both sides.
-        known = [n for n in (value, low, high, target) if n is not None]
-        padding = max((max(known) - min(known)) * 0.25, max(known) * 0.1)
-        start = max(0, min(known) - padding)
-        end = max(known) + padding
-
-        # Grey track (the whole axis), then the green lab range on top of it.
-        band_start = start if low is None else low  # no lower limit: begin at the axis start
-        band_end = end if high is None else high
-        for x0, x1, color in [(start, end, tint("grey", 0.18)), (band_start, band_end, tint("green", 0.35))]:
-            figure.add_shape(type="rect", x0=x0, x1=x1, y0=-0.5, y1=0.5, fillcolor=color,
-                             line_width=0, layer="below", row=number, col=1)
-
-        if target is not None:
-            figure.add_shape(type="line", x0=target, x1=target, y0=-0.85, y1=0.85,
-                             line=dict(color="#898781", width=3, dash="dash"), row=number, col=1)
-
-        # The value itself, as a dot in its status colour.
-        figure.add_trace(
-            go.Scatter(
-                x=[value],
-                y=[0],
-                mode="markers",
-                marker=dict(size=18, color=GROUPS[color_group(row["Status"])]["hex"],
-                            line=dict(color="white", width=2)),
-                hovertemplate=f"{row['Test']}: {value:g} {row['Unit']}<br>{row['Status']}<extra></extra>",
-            ),
-            row=number,
-            col=1,
+        items.append(
+            {
+                "title": title,
+                "value": value,
+                "low": to_number(row["Ref_Low"]),
+                "high": to_number(row["Ref_High"]),
+                "target": target,
+                "dot_color": style["hex"],
+                "band_color": tint("green", 0.35),
+                "hover": f"{row['Test']}: {value:g} {row['Unit']}<br>{row['Status']}",
+            }
         )
-        figure.update_xaxes(range=[start, end], showgrid=False, zeroline=False, row=number, col=1)
-        figure.update_yaxes(range=[-1, 1], visible=False, fixedrange=True, row=number, col=1)
 
-    # Left-align the row titles.
-    figure.update_annotations(x=0, xanchor="left", font_size=13)
-    figure.update_layout(height=125 * len(rows), showlegend=False, margin=dict(l=10, r=10, t=30, b=10))
-    st.plotly_chart(figure, config={"displayModeBar": False})
+    if items:
+        strip_chart(items)
+    else:
+        st.info("No numeric values to chart.")
 
 
 def show_key_markers(blood):

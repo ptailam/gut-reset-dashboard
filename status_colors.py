@@ -42,3 +42,34 @@ def tint(group, strength=0.22):
     hex_color = GROUPS[group]["hex"].lstrip("#")
     red, green, blue = (int(hex_color[i : i + 2], 16) for i in (0, 2, 4))
     return f"rgba({red}, {green}, {blue}, {strength})"
+
+
+# --- Gut colours (they reuse the same five colour groups) ---
+
+def gut_score_group(status, category=""):
+    """Colour group for a gut_scores.csv status."""
+    status = str(status).strip()
+    # Exception: in the disease table a "Low" similarity is good news, so it is not coloured.
+    if category == "Disease pattern similarity (%)" and status == "Low":
+        return "grey"
+    if status in ["Optimal", "Low risk"]:
+        return "green"
+    if status in ["Low", "Moderate risk"]:
+        return "orange"
+    if status in ["Non-ideal", "Top flag", "High (atypical)"]:
+        return "red"
+    return "grey"  # "Lower" and anything unexpected
+
+
+def microbe_group(status):
+    """Colour group for a gut_microbes.csv status."""
+    status = str(status).strip()
+    if status in ["Healthy", "Safe", "Not detected", "High optimal"] or status.startswith("Optimal"):
+        return "green"
+    if status == "High" or status.startswith("Low optimal"):
+        return "yellow"
+    if status in ["Very low", "Very high"] or status.startswith("Absent"):
+        return "orange"
+    if status.startswith("Above average"):
+        return "red"
+    return "grey"

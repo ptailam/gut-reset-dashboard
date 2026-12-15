@@ -106,3 +106,49 @@ Prompt 2b (iteration): two fixes on the Labs page.
 
 Log this in PROMPTS.md as "Prompt 2b (iteration)" with what changed and why.
 ```
+
+## Prompt 3
+
+**Summary:** Built the Gut page (`gut_page.py`): top cards, a per-category score chart with a
+dropdown, disease-pattern bars and health indicators, a food-actions list, and a filterable,
+colour-coded microbe table with a pathogen watch box. Gut colour rules were added to
+`status_colors.py`; chart and table code shared with Labs moved into `charts.py` and `helpers.py`.
+
+**Prompt:**
+
+```text
+Prompt 3: build the Gut page.
+
+Use gut_scores.csv and gut_microbes.csv. Some Score values are text
+(e.g. "None detected"), so handle non-numeric values safely.
+
+1. Add gut colours to status_colors.py and reuse them:
+   gut_scores Status:
+   - green: Optimal, Low risk
+   - orange: Low, Moderate risk
+   - red: Non-ideal, Top flag, High (atypical)
+   - grey: Lower
+   - EXCEPTION: in Category "Disease pattern similarity (%)", "Low" is grey
+   gut_microbes Status:
+   - green: Healthy, Safe, Not detected, High optimal, anything starting "Optimal"
+   - yellow: High, anything starting "Low optimal"
+   - orange: Very low, Very high, anything starting "Absent"
+   - red: anything starting "Above average"
+2. Top cards: gut health score (Rych Index, out of 100, with status),
+   Shannon diversity vs its healthy range, number of scores needing
+   attention (orange or red), and number of pathogens to watch.
+3. "Scores by category": for each Category except the disease one, a
+   chart in the same style as the Labs "Key markers" chart: each marker's
+   score as a coloured dot against its healthy band (Ref_Low to Ref_High).
+   Let me pick the category from a dropdown.
+4. "Health risks": a horizontal bar chart of the disease pattern
+   similarity % (highest first, Top flag bars in red), plus the Health
+   indicator scores with their status.
+5. "What this means for food": a short list of the Action text for every
+   orange or red score, with duplicates removed.
+6. "Microbes": a filter by Group, a colour-coded table (Group, Species,
+   Abundance %, healthy range, Status, Note), a "Pathogens to watch"
+   box listing anything red with its note, and a small summary of the
+   probiotic statuses (how many Absent, Low optimal, Optimal).
+7. Add Prompt 3 to PROMPTS.md with a 2-3 line summary.
+```

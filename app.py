@@ -3,6 +3,7 @@
 import streamlit as st
 
 from data_loader import LAB_LOG_TEST_COLUMN, get_profile_value, get_program_status, load_data
+from gut_page import show_gut
 from labs_page import show_labs
 from status_colors import is_flagged
 
@@ -78,5 +79,7 @@ if page == "Overview":
     show_overview(data)
 elif page == "Labs":
     show_labs(data)
+elif page == "Gut":
+    show_gut(data)
 else:
     st.info("Coming soon")
