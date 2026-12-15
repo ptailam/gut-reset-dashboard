@@ -10,3 +10,8 @@ __pycache__/
 
 # Personal files that must never be shared
 private/
+
+# Secrets and credentials. Never commit these.
+.env
+.env.*
+.streamlit/secrets.toml
