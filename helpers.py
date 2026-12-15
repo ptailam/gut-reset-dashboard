@@ -44,3 +44,15 @@ def style_rows(table, groups):
         return [f"background-color: {tint(groups[row.name], 0.16)}"] * len(row)
 
     return table.style.apply(color_row, axis=1)
+
+
+def find_column(table, keyword):
+    """Return the name of the first column whose name contains `keyword` (ignoring capitals).
+
+    This lets a page keep working if a column is renamed a little,
+    e.g. "Synthroid on waking (Y/N)" is found with the keyword "on waking".
+    """
+    for name in table.columns:
+        if keyword.lower() in str(name).lower():
+            return name
+    raise KeyError(f'No column containing "{keyword}". The columns are: {list(table.columns)}')

@@ -8,6 +8,7 @@ from gut_page import show_gut
 from labs_page import show_labs
 from meals_page import show_meals
 from status_colors import is_flagged
+from tracking_page import show_tracking
 
 PAGES = ["Overview", "Labs", "Gut", "Food Rules", "Meals", "Tracking"]
 
@@ -87,5 +88,7 @@ elif page == "Food Rules":
     show_food_rules(data)
 elif page == "Meals":
     show_meals(data)
+elif page == "Tracking":
+    show_tracking(data)
 else:
     st.info("Coming soon")

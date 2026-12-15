@@ -30,6 +30,7 @@ The app opens at http://localhost:8501. Press Ctrl+C in the terminal to stop it.
 | `gut_page.py` | The Gut page |
 | `food_rules_page.py` | The Food Rules page |
 | `meals_page.py` | The Meals page, with the live rule check |
+| `tracking_page.py` | The Tracking page |
 | `charts.py`, `helpers.py` | Chart and table code shared by the Labs and Gut pages |
 | `status_colors.py` | The status colour scheme used across the app |
 | `data_loader.py` | Loads the CSV files and works out the phase, week and food codes |
@@ -38,4 +39,4 @@ The app opens at http://localhost:8501. Press Ctrl+C in the terminal to stop it.
 
 ## Status
 
-The Overview, Labs, Gut, Food Rules and Meals pages have content so far. The other pages say "Coming soon".
+Every page now has content.

@@ -225,3 +225,41 @@ freq_codes.csv.
    slot, to make the point that most dishes need a protein boost.
 7. Add Prompt 5 to PROMPTS.md with a 2-3 line summary.
 ```
+
+## Prompt 6
+
+**Summary:** Built the Tracking page (`tracking_page.py`): streak, 7-day score comparison, weight change
+and zero-sugar cards; a coloured daily score chart with a rolling average; a weight trend with
+start and goal lines and a weeks-to-goal estimate; habit percentages with a weekly heatmap; water,
+protein and blood pressure charts with dashed targets; and a table of days with notes. Columns are
+found by keyword (`find_column` in `helpers.py`) so small renames do not break the page.
+
+**Prompt:**
+
+```text
+Prompt 6: build the Tracking page.
+
+Use daily_log.csv, lab_log.csv, daily_targets.csv and profile.csv.
+Find columns by keyword rather than exact name where sensible (e.g. the
+medication column is the one containing "on waking"), so the page still
+works if column names change slightly.
+
+1. Top cards: current streak of days with score >= 6, average score for
+   the last 7 logged days vs the 7 before (show the change), weight change
+   since the start, and % of days with zero sugar.
+2. Daily score chart: a bar per day coloured by score (6-7 green,
+   4-5 yellow, 0-3 red) with a 7-day rolling average line on top.
+3. Weight trend: Body weight from lab_log.csv as a line, the starting
+   weight and "Goal weight (lb)" from profile.csv as dashed lines, and a
+   simple estimate of how many weeks to the goal at the current rate.
+4. Habits: % of days "Y" for each Y/N habit (medication on waking, zero
+   sugar, fermented food, strength) and % of days with NO "never" food,
+   as a bar chart. Also a heatmap of week number x habit showing the
+   weekly %, so improvement over time is visible.
+5. Water and protein: daily lines with their targets from
+   daily_targets.csv as dashed lines (protein per day, water).
+6. Blood pressure: systolic and diastolic from lab_log.csv with their
+   targets (120 and 80) as dashed lines.
+7. A small table of days that have notes.
+8. Add Prompt 6 to PROMPTS.md with a 2-3 line summary.
+```
