@@ -74,6 +74,7 @@ def show_about():
     st.warning(text["fictional"])  # always visible, outside the expander
 
     with st.expander("About this app", expanded=True):  # open by default
+        st.write(text["name_note"])
         st.markdown("**The problem**")
         st.write(text["problem"])
         st.markdown("**What the app does**")
@@ -95,7 +96,7 @@ def show_page_intro(page_name):
     st.info(
         f"**What this page shows:** {text['what']}\n\n"
         f"**How to read it:** {text['how']}\n\n"
-        f"**Why it matters for Arjun's plan:** {text['why']}"
+        f"**Why it matters for Gautam's plan:** {text['why']}"
     )
 
 

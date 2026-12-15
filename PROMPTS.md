@@ -309,3 +309,7 @@ non-technical reader.
 6. Add Prompt 7 to PROMPTS.md, noting it was added after reviewing the
    app from a first-time viewer's point of view.
 ```
+
+## Prompt 8
+
+**Summary:** Renamed the fictional persona to "Gutsy Gautam Fibrewala" throughout the data, text and docs, and added a one-line explanation of the name.

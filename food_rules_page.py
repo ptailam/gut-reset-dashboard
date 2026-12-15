@@ -1,4 +1,4 @@
-"""The Food Rules page: what Arjun may eat, and how often, in each phase."""
+"""The Food Rules page: what Gautam may eat, and how often, in each phase."""
 
 import pandas as pd
 import plotly.graph_objects as go

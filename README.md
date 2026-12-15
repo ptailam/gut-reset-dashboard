@@ -3,8 +3,10 @@
 A Streamlit dashboard that tracks a 12-week gut reset plan: labs, gut scores,
 food rules, meals and daily habits.
 
-All data describes **Arjun Rao, a fictional person**. See [data/README.md](data/README.md)
+All data describes **Gutsy Gautam Fibrewala, a fictional person**. See [data/README.md](data/README.md)
 for what each CSV file holds.
+
+About the name: "Gutsy" for the guts it takes to give up sugar, "Gautam" because it starts with "gut", and "Fibrewala" because fibre is the family business on this plan.
 
 ## Set up (once)
 

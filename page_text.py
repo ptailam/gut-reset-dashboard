@@ -8,11 +8,14 @@ PAGE_TEXT = {
     # The Overview page has an "About this app" section instead of a short info box.
     "Overview": {
         "fictional": (
-            "**Arjun Rao is a fictional person.** All the names, lab values, gut scores and daily logs "
+            "**Gutsy Gautam Fibrewala is a fictional person.** All the names, lab values, gut scores and daily logs "
             "in this app are made up for a course project. Nothing here is real health data."
         ),
+        "name_note": (
+            "**About the name:** \"Gutsy\" for the guts it takes to give up sugar, \"Gautam\" because it starts with \"gut\", and \"Fibrewala\" because fibre is the family business on this plan."
+        ),
         "problem": (
-            "Arjun is following a 12-week \"gut reset\" plan, in three phases: Restore (weeks 1-2), "
+            "Gautam is following a 12-week \"gut reset\" plan, in three phases: Restore (weeks 1-2), "
             "Rebuild (weeks 3-10) and Maintain (weeks 11-12). To do it properly he has to combine four things: "
             "a gut microbiome report (a lab analysis of the bacteria in his gut), blood work, the timing of his "
             "medication (his thyroid pill must be taken on an empty stomach, away from many foods and supplements) "
@@ -85,7 +88,7 @@ PAGE_TEXT = {
         ),
     },
     "Food Rules": {
-        "what": "How often Arjun may eat each of about 275 foods, for the phase of the plan you pick.",
+        "what": "How often Gautam may eat each of about 275 foods, for the phase of the plan you pick.",
         "how": (
             "Each food has a code: NEVER (red) avoid, WEEKLY (orange) up to once a week, E3D (yellow) once every "
             "3 days, EOD (light green) every other day, DAILY (dark green) every day, FREE (grey) no limit. "
@@ -110,7 +113,7 @@ PAGE_TEXT = {
         ),
     },
     "Tracking": {
-        "what": "How well Arjun is sticking to the plan, day by day: score, weight, habits, water, protein and blood pressure.",
+        "what": "How well Gautam is sticking to the plan, day by day: score, weight, habits, water, protein and blood pressure.",
         "how": (
             "The daily score is out of 7 (higher is better): bars are green for 6-7, yellow for 4-5 and red for "
             "0-3. Dashed lines are targets. In the habits heatmap, a darker square means the habit was done more "

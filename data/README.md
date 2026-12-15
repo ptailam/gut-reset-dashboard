@@ -1,6 +1,6 @@
 # Sample data (fictional person)
 
-All data describes **Arjun Rao, a fictional person** created for a course project. Names, medications, lab values and gut scores are invented.
+All data describes **Gutsy Gautam Fibrewala, a fictional person** created for a course project. Names, medications, lab values and gut scores are invented.
 
 | File | What it holds |
 |---|---|
