@@ -42,3 +42,43 @@ Step 1 only: set up the project and the data layer.
 
 Keep the code simple and well commented. I'm new to Python.
 ```
+
+## Prompt 2
+
+**Summary:** Built the Labs page (`labs_page.py`): colour-group counts, a filterable colour-coded
+table, a key-markers chart, details for flagged results, tests still to do, and trend lines with
+targets. The status colour scheme lives in `status_colors.py` so every page uses the same one.
+
+**Prompt:**
+
+```text
+Prompt 2: build the Labs page.
+
+Use blood_results.csv and lab_log.csv. Value columns can contain text
+like "6-7", "Trace" or "Negative", so handle non-numeric values safely.
+
+1. Status colours (use the same scheme everywhere in the app):
+   - red: HIGH, Low, Insufficient
+   - orange: Borderline, High-normal, Slightly high, Trace, Slightly abnormal
+   - yellow: any status starting with "Low-normal"
+   - green: any status starting with "Normal"
+   - grey: Not tested, Not recorded, TO CONFIRM, or starting with "Baseline"
+2. At the top, show counts of results in each colour group as small cards.
+3. Filters: Panel (multi-select), a "Flagged only" toggle (red, orange and
+   yellow), and a search box for the test name.
+4. A colour-coded table: Panel, Test, Value, Unit, lab range (Ref_Low to
+   Ref_High), Target, Status, Action.
+5. A "Key markers" chart: for TSH, HbA1c, Uric acid, HDL, 25-OH Vitamin D,
+   Vitamin B12 and Calcium, a horizontal bar per marker showing where the
+   value sits against its lab range and personal target ("Target (number)",
+   "Better if" = lower/higher). Use plotly.
+6. An expander for each flagged result showing Interpretation, Action and
+   Gut_Link.
+7. A "Tests still to do" list (Status = Not tested or Not recorded).
+8. A trend section: pick any test that has more than one date in
+   lab_log.csv (e.g. Body weight, BP systolic) and show a line chart with
+   its target as a dashed line.
+9. Add Prompt 2 to PROMPTS.md with a 2-3 line summary.
+
+Keep the code in a separate file for this page if that keeps app.py clean.
+```

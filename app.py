@@ -2,20 +2,9 @@
 
 import streamlit as st
 
-from data_loader import get_profile_value, get_program_status, load_data
-
-# Blood results with one of these statuses count as "flagged".
-FLAGGED_STATUSES = [
-    "HIGH",
-    "Low",
-    "Insufficient",
-    "Borderline",
-    "High-normal",
-    "Low-normal",
-    "Slightly high",
-    "Trace",
-    "Slightly abnormal",
-]
+from data_loader import LAB_LOG_TEST_COLUMN, get_profile_value, get_program_status, load_data
+from labs_page import show_labs
+from status_colors import is_flagged
 
 PAGES = ["Overview", "Labs", "Gut", "Food Rules", "Meals", "Tracking"]
 
@@ -48,8 +37,7 @@ def show_overview(data):
     """Show the four metric cards."""
     # Card 1: latest weight compared with the first (starting) weight.
     lab_log = data["lab_log"]
-    test_column = "Test (must match Blood_Results)"
-    weights = lab_log[lab_log[test_column] == "Body weight"].sort_values("Date")
+    weights = lab_log[lab_log[LAB_LOG_TEST_COLUMN] == "Body weight"].sort_values("Date")
     starting_weight = weights["Value"].astype(float).iloc[0]
     latest_weight = weights["Value"].astype(float).iloc[-1]
     weight_change = latest_weight - starting_weight
@@ -60,7 +48,7 @@ def show_overview(data):
     average_score = daily_log["Score (0-7)"].tail(7).mean()
 
     # Card 4: how many blood results need attention.
-    flagged_count = data["blood_results"]["Status"].isin(FLAGGED_STATUSES).sum()
+    flagged_count = data["blood_results"]["Status"].apply(is_flagged).sum()
 
     card1, card2, card3, card4 = st.columns(4)
     card1.metric(
@@ -88,5 +76,7 @@ st.header(page)
 
 if page == "Overview":
     show_overview(data)
+elif page == "Labs":
+    show_labs(data)
 else:
     st.info("Coming soon")

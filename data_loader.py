@@ -12,6 +12,9 @@ import streamlit as st
 # The data/ folder that sits next to this file.
 DATA_FOLDER = Path(__file__).parent / "data"
 
+# The column in lab_log.csv that holds the test name.
+LAB_LOG_TEST_COLUMN = "Test (must match Blood_Results)"
+
 # Columns that hold dates, for each file that has them.
 DATE_COLUMNS = {
     "daily_log": ["Date"],

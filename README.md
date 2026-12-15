@@ -26,10 +26,12 @@ The app opens at http://localhost:8501. Press Ctrl+C in the terminal to stop it.
 | File | What it does |
 |---|---|
 | `app.py` | The page the user sees |
+| `labs_page.py` | The Labs page |
+| `status_colors.py` | The status colour scheme used across the app |
 | `data_loader.py` | Loads the CSV files and works out the phase, week and food codes |
 | `data/` | The sample data |
 | `PROMPTS.md` | Log of the prompts used to build the app |
 
 ## Status
 
-Only the Overview page has content so far. The other pages say "Coming soon".
+The Overview and Labs pages have content so far. The other pages say "Coming soon".
