@@ -28,6 +28,7 @@ The app opens at http://localhost:8501. Press Ctrl+C in the terminal to stop it.
 | File | What it does |
 |---|---|
 | `app.py` | The page the user sees |
+| `overview_page.py` | The Overview page: timeline, progress cards, trends and shortcuts |
 | `labs_page.py` | The Labs page |
 | `gut_page.py` | The Gut page |
 | `food_rules_page.py` | The Food Rules page |

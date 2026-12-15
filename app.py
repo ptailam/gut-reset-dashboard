@@ -2,13 +2,13 @@
 
 import streamlit as st
 
-from data_loader import LAB_LOG_TEST_COLUMN, get_profile_value, get_program_status, load_data
+from data_loader import get_profile_value, get_program_status, load_data
 from food_rules_page import show_food_rules
 from gut_page import show_gut
 from labs_page import show_labs
 from meals_page import show_meals
+from overview_page import show_overview
 from page_text import FOOTER, PAGE_TEXT
-from status_colors import is_flagged
 from tracking_page import show_tracking
 
 PAGES = ["Overview", "Labs", "Gut", "Food Rules", "Meals", "Tracking"]
@@ -36,36 +36,6 @@ def show_header(data):
         f"**Now:** Phase {status['phase']}, {week_text} &nbsp;|&nbsp; "
         f"**Daily protein target:** {protein} g"
     )
-
-
-def show_overview(data):
-    """Show the four metric cards."""
-    # Card 1: latest weight compared with the first (starting) weight.
-    lab_log = data["lab_log"]
-    weights = lab_log[lab_log[LAB_LOG_TEST_COLUMN] == "Body weight"].sort_values("Date")
-    starting_weight = weights["Value"].astype(float).iloc[0]
-    latest_weight = weights["Value"].astype(float).iloc[-1]
-    weight_change = latest_weight - starting_weight
-
-    # Cards 2 and 3: days logged, and average score for the last 7 logged days.
-    daily_log = data["daily_log"].sort_values("Date")
-    days_logged = len(daily_log)
-    average_score = daily_log["Score (0-7)"].tail(7).mean()
-
-    # Card 4: how many blood results need attention.
-    flagged_count = data["blood_results"]["Status"].apply(is_flagged).sum()
-
-    card1, card2, card3, card4 = st.columns(4)
-    card1.metric(
-        "Latest weight",
-        f"{latest_weight:.1f} lb",
-        delta=f"{weight_change:.1f} lb vs start",
-        delta_color="inverse",  # Losing weight is the goal, so a drop shows green.
-        help=f"Starting weight: {starting_weight:.1f} lb",
-    )
-    card2.metric("Days logged", days_logged)
-    card3.metric("Avg daily score", f"{average_score:.1f} / 7", help="Last 7 logged days")
-    card4.metric("Flagged blood results", flagged_count, help="Results outside or near the edge of the ideal range")
 
 
 def show_about():
@@ -111,16 +81,15 @@ def show_footer():
 st.set_page_config(page_title="Gut Reset Dashboard", layout="wide")
 
 data = load_data()
-page = st.sidebar.radio("Pages", PAGES)
+page = st.sidebar.radio("Pages", PAGES, key="page")  # the key lets the Overview buttons switch pages
 
 show_header(data)
 st.divider()
 st.header(page)
 
 if page == "Overview":
-    show_about()
-    st.subheader("Progress at a glance")
     show_overview(data)
+    show_about()  # below the visuals, so the page opens with the summary
 else:
     show_page_intro(page)
     if page == "Labs":

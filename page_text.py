@@ -14,6 +14,21 @@ PAGE_TEXT = {
         "name_note": (
             "**About the name:** \"Gutsy\" for the guts it takes to give up sugar, \"Gautam\" because it starts with \"gut\", and \"Fibrewala\" because fibre is the family business on this plan."
         ),
+        # Short name and message pieces for the friendly line at the top of the page.
+        "short_name": "Gutsy Gautam",
+        "message": {
+            "not_started": "{name}'s plan starts on {date}. Time to stock up on fibre!",
+            "weight_down": "{name} is {amount} lb down",
+            "weight_up": "{name} is {amount} lb up",
+            "weight_flat": "{name} is holding steady",
+            "weight_none": "{name} is getting on with the plan",
+            "streak": " and on a {days}-day streak",
+            "cheer_good": "Keep the fibre coming!",
+            "cheer_ok": "Keep going. One more fibre-rich day will help.",
+            "cheer_low": "Every logged day counts. Tomorrow is a fresh start.",
+        },
+        "card_legend": "Card colours: 🟢 going well, 🟠 keep an eye on it, 🔴 needs attention.",
+        "timeline_caption": "The 12-week plan in three phases. The diamond marks the current week.",
         "problem": (
             "Gautam is following a 12-week \"gut reset\" plan, in three phases: Restore (weeks 1-2), "
             "Rebuild (weeks 3-10) and Maintain (weeks 11-12). To do it properly he has to combine four things: "
@@ -51,7 +66,7 @@ PAGE_TEXT = {
             ),
         ],
         "page_guide": {
-            "Overview": "The headline numbers at a glance: weight, days logged, daily score and flagged blood results.",
+            "Overview": "A friendly summary: the plan timeline, progress cards, trend lines and a shortcut to every other page.",
             "Labs": "His blood and urine results, colour-coded, with key markers and trends over time.",
             "Gut": "His gut microbiome scores, disease patterns and the individual bacteria found.",
             "Food Rules": "How often he may eat each food in each phase of the plan.",

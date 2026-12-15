@@ -75,6 +75,12 @@ def get_program_status(settings, today=None):
     return {"start_date": start_date, "week": week, "phase": phase}
 
 
+def get_phase_weeks(settings):
+    """Return the length of each phase in weeks, e.g. [2, 8, 2]."""
+    values = dict(zip(settings["key"], settings["value"]))
+    return [int(values["phase1_weeks"]), int(values["phase2_weeks"]), int(values["phase3_weeks"])]
+
+
 def get_code_caps(freq_codes):
     """Return {"NEVER": 0, "WEEKLY": 1, ... "FREE": None}: the weekly cap for each code.
 

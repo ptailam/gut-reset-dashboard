@@ -44,6 +44,16 @@ def hex_of(name):
     return FOOD_CODES[name]["hex"]
 
 
+def soften(name, amount=0.6):
+    """A pale, solid version of a colour: the colour mixed with white (0 = the colour, 1 = white).
+
+    Unlike tint(), the result is not see-through, so dark text on top of it is always readable.
+    """
+    hex_color = hex_of(name).lstrip("#")
+    mixed = [round(int(hex_color[i : i + 2], 16) * (1 - amount) + 255 * amount) for i in (0, 2, 4)]
+    return "#{:02x}{:02x}{:02x}".format(*mixed)
+
+
 def tint(group, strength=0.22):
     """A see-through version of a colour, so text stays readable on top.
 

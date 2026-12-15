@@ -313,3 +313,42 @@ non-technical reader.
 ## Prompt 8
 
 **Summary:** Renamed the fictional persona to "Gutsy Gautam Fibrewala" throughout the data, text and docs, and added a one-line explanation of the name.
+
+## Prompt 9 (iteration)
+
+**Summary:** Made the Overview page more engaging (`overview_page.py`): a friendly one-line message that
+changes with the data, a 12-week plan timeline with a current-week marker, four colour-coded progress
+cards, two sparklines (daily score and weight), and an "At a glance" tile with an "Open" button for
+each other page. "About this app" and the fictional-data note moved below the visuals.
+
+**Prompt:**
+
+```text
+Prompt 9 (iteration): make the Overview page more engaging, without
+overdoing it. Reuse the colours in status_colors.py.
+
+1. Program timeline: a horizontal 12-week bar split into Phase 1
+   (weeks 1-2), Phase 2 (weeks 3-10) and Phase 3 (weeks 11-12), each in
+   its own soft colour, with a marker for the current week and a label
+   like "Week 5 of 12".
+2. Make the 4 metric cards colourful: give each a soft coloured border
+   or background based on how it's going (green = good, orange = watch,
+   red = needs attention) and a small icon.
+3. Add two small sparklines under the cards: daily score (last 14 days)
+   and weight (all weigh-ins), so the trend is visible at a glance.
+4. "At a glance" row: one small coloured tile per page, each with one
+   headline and a button that opens that page:
+   - Labs: number of out-of-range results
+   - Gut: gut score out of 100
+   - Food Rules: number of foods to avoid in the current phase
+   - Meals: number of OK dishes this phase
+   - Tracking: current streak of 6+ days
+5. A friendly one-line message at the top that changes with the data,
+   e.g. "Gutsy Gautam is 7.1 lb down and on a 5-day streak. Keep the
+   fibre coming!" Keep it light, not cheesy.
+6. Keep the "About this app" section and the fictional-data note, but
+   move "About this app" below the new content so the page opens with
+   the visuals.
+7. Update the Overview description in page_text.py if needed, and add
+   Prompt 9 to PROMPTS.md.
+```
